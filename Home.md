@@ -14,3 +14,4 @@ Schedule of Assignments
 * Do the [React Tutorial](https://facebook.github.io/react/docs/tutorial.html)
 * Extend the system you built with the react tutorial so that comments are stored in a database.
 * Extend the react tutorial system so that an authenticated user can edit the text in a single page blog with a comment section.  Make sure the design of your system is consistent with React patterns.
+* Add your CSRF solution to your blogging system.
