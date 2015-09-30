@@ -6,7 +6,7 @@ __CSE 405 Server Programming at CSUSB in Spring 2016__
 | Deadline |   ID   | Points |         Assignment         |   Notes   |
 |----------|:------:|-------:|----------------------------|-----------|
 | Apr 7    | c9     |  20    | [[Cloud9]]                 |  I need to fix index.html.         |
-| ??? ??   |        | 100    | [[SQL]]                    |           |
+| ??? ??   |        | 100    | [[SQL]]                    |  Complete c9 database description.         |
 | ??? ??   |        | 100    | [[]]                       | Do the Codecademy PHP tutorial.          |
 | ??? ??   |        | 100    | [[]]                       | Track the number of views of a Web page.  Store in database. Use the PHP PDO facility to connect to the database.          |
 | ??? ??   |        | 100    | [[]]                       | There are two ways to build a Web page from database records: incorporate information at server-side page generation time and incorporate information on the client-side via Ajax retrieval. Note: a PHP script is needed to respond to Ajax requests.  For this assignment, display the number of page views using both techniques.           |
