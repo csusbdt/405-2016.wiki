@@ -1,0 +1,16 @@
+## Overview
+
+There are two ways to build a Web page from database records: (1) incorporate information at server-side page generation time and (2) incorporate information on the client-side via Ajax retrieval when the Web page is loaded.  
+
+In this assignment, you will create a Web page that displays the number of times the page has been retrieved from the server (called page views).  You should do this using technique 1 above (page generation on the server).  In the next assignment, you will accomplish the same result using technique 2 (Ajax retrieval).
+
+There are a number of different ways to connect to the database 
+
+## Instructions
+
+In your workspace, create a new MySQL database named _track1_.  Use this database to store a page view counter.
+
+Create a script in _index.php_ that makes a database connection using the PHP PDO facility.  When the script runs, increment the value of a page counter in the database and then insert this number into the HTML that gets returned to the browser.
+
+Think about the race condition that exists when 2 clients access the script at the same time.  Two instances of the script will read the counter, increment it, then write the counter back into the database. If clients 1 and 2 both read the counter before writing it, then one of the increments will be lost. Explain to me in your email how to solve this problem.
+
