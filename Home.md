@@ -15,3 +15,15 @@ Schedule of Assignments
 * Extend the system you built with the react tutorial so that comments are stored in a database.
 * Extend the react tutorial system so that an authenticated user can edit the text in a single page blog with a comment section.  Make sure the design of your system is consistent with React patterns.
 * Add your CSRF solution to your blogging system.
+
+# Course Website
+
+__CSE 405 Server Programming at CSUSB in Spring 2016__
+
+
+| Deadline |   ID   | Points |         Assignment         |   Notes   |
+|----------|:------:|-------:|----------------------------|-----------|
+| Apr 7    | c9     |  20    | [[Cloud9]]                 |           |
+| Apr 11   | sql    | 100    | [[SQL Tutorial]]           |           |
+| ??? ??   |        | 100    | [[]]                       |           |
+
