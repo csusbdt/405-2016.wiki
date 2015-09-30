@@ -23,7 +23,7 @@ __CSE 405 Server Programming at CSUSB in Spring 2016__
 
 | Deadline |   ID   | Points |         Assignment         |   Notes   |
 |----------|:------:|-------:|----------------------------|-----------|
-| Apr 7    | c9     |  20    | [[Cloud9]]                 |           |
+| Apr 7    | c9     |  20    | [[Cloud9]]                 |  I need to fix index.html.         |
 | Apr 11   | sql    | 100    | [[SQL Tutorial]]           |           |
 | ??? ??   |        | 100    | [[]]                       |           |
 
