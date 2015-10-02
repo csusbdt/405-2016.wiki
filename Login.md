@@ -9,3 +9,5 @@ Create a login page.  When the user logs in, they go to the clickme page describ
 Create a Web page that has a button that says "Click me."  Track the number of times the logged in user clicks the button.  Track the number of clicks separately for each user.  Maintain these numbers in the database. 
 
 Require the user to login to access this page.  If a user tries to access the clickme page directly, they should be redirected to the login page.
+
+Add a logout button to the clickme page.  When the user clicks on this button, they should be logged out and directed to the login page.
