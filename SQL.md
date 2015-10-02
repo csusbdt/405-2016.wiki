@@ -8,7 +8,7 @@ Once you have finished, make your Code School profile page public so I can verif
 
 Read the documentation on how to create and use a MySQL database on Cloud9.  Create a sample database named _fred_ that contains a table named _mydata_ with the following structure.
 
-EXAMPLE HERE
+MARK, CAN YOU COME UPWITH A GOOD SAMPLE DATABASE STRUCTURE TO USE HERE?
 
 ## Submission
 
