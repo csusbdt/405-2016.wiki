@@ -12,7 +12,7 @@ __CSE 405 Server Programming at CSUSB in Spring 2016__
 | ??? ??   | track2 | 100    | [[Track 2]]                       |            |
 | ??? ??   |        | 100    | [[Login]]                  |           |
 | ??? ??   |        | 100    | [[Blog1]]                  |          |
-| ??? ??   |        | 100    | [[Blog2]]                  | Use the Github markdown API to convert markdown to HTML in your blog system.          |
+| ??? ??   |        | 100    | [[Blog2]]                  |          |
 | ??? ??   |        | 100    | [[]]                       | Do the [Code School React Tutorial](https://www.codeschool.com/courses/shaping-up-with-angular-js).          |
 | ??? ??   |        | 100    | [[]]                       | Do the [Facebook React Tutorial](https://facebook.github.io/react/docs/tutorial.html).          |
 | ??? ??   |        | 100    | [[]]                       | Extend the system you built with the react tutorial so that comments are stored in a database.          |
