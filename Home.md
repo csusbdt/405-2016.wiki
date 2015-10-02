@@ -8,9 +8,9 @@ __CSE 405 Server Programming at CSUSB in Spring 2016__
 | Apr 7    | c9     |  20    | [[Cloud9]]                 |  I need to fix index.html.         |
 | ??? ??   | sql    | 100    | [[SQL]]                    |  Complete c9 database description.         |
 | ??? ??   | php    | 100    | [[PHP]]                    |           |
-| ??? ??   | track1 | 100    | [[Track 1]]                |           |
+| ??? ??   | track1 | 100    | [[Track 1]]                | I have students create a new database for each assignment.  Does this work and is this the best approach?          |
 | ??? ??   | track2 | 100    | [[Track 2]]                       |            |
-| ??? ??   |        | 100    | [[]]                       |  Require authentication to view a Web page.  The Web page has a button that says "Click me."  Track the number of times the logged in user clicks the button.         |
+| ??? ??   |        | 100    | [[Login]]                  |           |
 | ??? ??   |        | 100    | [[]]                       |  Add a log out feature to the Web page.         |
 | ??? ??   |        | 100    | [[]]                       |  Create a simple blog system that allows authenticated users to edit the text in a single page.         |
 | ??? ??   |        | 100    | [[]]                       | Use the Github markdown API to convert markdown to HTML in your blog system.          |
