@@ -11,3 +11,7 @@ Create a Web page that has a button that says "Click me."  Track the number of t
 Require the user to login to access this page.  If a user tries to access the clickme page directly, they should be redirected to the login page.
 
 Add a logout button to the clickme page.  When the user clicks on this button, they should be logged out and directed to the login page.
+
+If a user is logged in, if they go to the login page, they should be directed directly to the clickme page without having to log in again.
+
+Find out the default expiration time for the session that the login function is based on.  Change the expiration to 15 minutes.
