@@ -11,9 +11,8 @@ __CSE 405 Server Programming at CSUSB in Spring 2016__
 | ??? ??   | track1 | 100    | [[Track 1]]                | I have students create a new database for each assignment.  Does this work and is this the best approach?          |
 | ??? ??   | track2 | 100    | [[Track 2]]                       |            |
 | ??? ??   |        | 100    | [[Login]]                  |           |
-| ??? ??   |        | 100    | [[]]                       |  Add a log out feature to the Web page.         |
-| ??? ??   |        | 100    | [[]]                       |  Create a simple blog system that allows authenticated users to edit the text in a single page.         |
-| ??? ??   |        | 100    | [[]]                       | Use the Github markdown API to convert markdown to HTML in your blog system.          |
+| ??? ??   |        | 100    | [[Blog1]]                  |          |
+| ??? ??   |        | 100    | [[Blog2]]                  | Use the Github markdown API to convert markdown to HTML in your blog system.          |
 | ??? ??   |        | 100    | [[]]                       | Do the [Code School React Tutorial](https://www.codeschool.com/courses/shaping-up-with-angular-js).          |
 | ??? ??   |        | 100    | [[]]                       | Do the [Facebook React Tutorial](https://facebook.github.io/react/docs/tutorial.html).          |
 | ??? ??   |        | 100    | [[]]                       | Extend the system you built with the react tutorial so that comments are stored in a database.          |
