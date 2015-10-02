@@ -1,1 +1,11 @@
-Require authentication to view a Web page.  The Web page has a button that says "Click me."  Track the number of times the logged in user clicks the button.
+## Instructions
+
+In your cse405 workspace, create a folder named login. Place all the work you do for this assignment in this folder.
+
+In your workspace, create a new MySQL database named _login_.  Use this database to store button clicks as described below.
+
+Create a login page.  When the user logs in, they go to the clickme page described next.
+
+Create a Web page that has a button that says "Click me."  Track the number of times the logged in user clicks the button.  Track the number of clicks separately for each user.  Maintain these numbers in the database. 
+
+Require the user to login to access this page.  If a user tries to access the clickme page directly, they should be redirected to the login page.
