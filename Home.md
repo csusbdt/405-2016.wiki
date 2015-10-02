@@ -8,11 +8,11 @@ __CSE 405 Server Programming at CSUSB in Spring 2016__
 | Apr 7    | c9     |  20    | [[Cloud9]]                 |  I need to fix index.html.         |
 | ??? ??   | sql    | 100    | [[SQL]]                    |  Complete c9 database description.         |
 | ??? ??   | php    | 100    | [[PHP]]                    |           |
-| ??? ??   | track1 | 100    | [[Track 1]]                | I have students create a new database for each assignment.  Does this work and is this the best approach?          |
-| ??? ??   | track2 | 100    | [[Track 2]]                       |            |
+| ??? ??   | track1 | 100    | [[Track 1]]                |           |
+| ??? ??   | track2 | 100    | [[Track 2]]                |           |
 | ??? ??   |        | 100    | [[Login]]                  |           |
-| ??? ??   |        | 100    | [[Blog1]]                  |          |
-| ??? ??   |        | 100    | [[Blog2]]                  |          |
+| ??? ??   |        | 100    | [[Blog1]]                  |           |
+| ??? ??   |        | 100    | [[Blog2]]                  |           |
 | ??? ??   |        | 100    | [[]]                       | Do the [Code School React Tutorial](https://www.codeschool.com/courses/shaping-up-with-angular-js).          |
 | ??? ??   |        | 100    | [[]]                       | Do the [Facebook React Tutorial](https://facebook.github.io/react/docs/tutorial.html).          |
 | ??? ??   |        | 100    | [[]]                       | Extend the system you built with the react tutorial so that comments are stored in a database.          |
