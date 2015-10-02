@@ -8,6 +8,8 @@ There are a number of different ways to connect to the database
 
 ## Instructions
 
+In your cse405 workspace, create a folder named track1. Place all the work you do for this assignment in this folder.
+
 In your workspace, create a new MySQL database named _track1_.  Use this database to store a page view counter.
 
 Create a script in _index.php_ that makes a database connection using the PHP PDO facility.  When the script runs, increment the value of a page counter in the database and then insert this number into the HTML that gets returned to the browser.
