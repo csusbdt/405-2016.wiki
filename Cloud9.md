@@ -10,11 +10,11 @@ In this course, you will create a single Cloud9 workspace named _cse405_ and use
 <pre>
 &lt;h2>CSE 405 Assignments&lt;/h2>
 &lt;ul>
-&nbsp;&nbsp;&lt;li>&lt;a href="track1/">html&lt;/a>
-&nbsp;&nbsp;&lt;li>&lt;a href="track2/">css&lt;/a>
-&nbsp;&nbsp;&lt;li>&lt;a href="login/">less&lt;/a>
-&nbsp;&nbsp;&lt;li>&lt;a href="blog1/">bootstrap&lt;/a>
-&nbsp;&nbsp;&lt;li>&lt;a href="blog2/">ajax&lt;/a>
+&nbsp;&nbsp;&lt;li>&lt;a href="track1/">track1&lt;/a>
+&nbsp;&nbsp;&lt;li>&lt;a href="track2/">track2&lt;/a>
+&nbsp;&nbsp;&lt;li>&lt;a href="login/">login&lt;/a>
+&nbsp;&nbsp;&lt;li>&lt;a href="blog1/">blog1&lt;/a>
+&nbsp;&nbsp;&lt;li>&lt;a href="blog2/">blog2&lt;/a>
 &nbsp;&nbsp;&lt;li>&lt;a href="react1/">react1&lt;/a>
 &nbsp;&nbsp;&lt;li>&lt;a href="react2/">react2&lt;/a>
 &nbsp;&nbsp;&lt;li>&lt;a href="react2/">react3&lt;/a>
