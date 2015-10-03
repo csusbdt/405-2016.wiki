@@ -1,6 +1,6 @@
 ## Instructions
 
-In your cse405 workspace, create a folder named login. Place all the work you do for this assignment in this folder.
+In your cse405 workspace, create a folder named _login_. Place all the work you do for this assignment in this folder.
 
 In your workspace, create a new MySQL database named _login_.  Use this database to store button clicks as described below.
 
@@ -15,3 +15,7 @@ Add a logout button to the clickme page.  When the user clicks on this button, t
 If a user is logged in, if they go to the login page, they should be directed directly to the clickme page without having to log in again.
 
 Find out the default expiration time for the session that the login function is based on.  Change the expiration to 15 minutes.
+
+## Submission
+
+Send me an email with a link to your Cloud9 workspace. Include your name and subject line of _login_ in the email.
