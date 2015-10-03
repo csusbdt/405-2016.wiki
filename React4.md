@@ -1,0 +1,1 @@
+Extend the react tutorial system so that an authenticated user can edit the text in a single page blog with a comment section.  Make sure the design of your system is consistent with React patterns.
