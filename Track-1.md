@@ -8,7 +8,7 @@ There are a number of different ways to connect to the database
 
 ## Instructions
 
-In your cse405 workspace, create a folder named track1. Place all the work you do for this assignment in this folder.
+In your cse405 workspace, create a folder named _track1_. Place all the work you do for this assignment in this folder.
 
 In your workspace, create a new MySQL database named _track1_.  Use this database to store a page view counter.
 
@@ -16,3 +16,6 @@ Create a script in _index.php_ that makes a database connection using the PHP PD
 
 Think about the race condition that exists when 2 clients access the script at the same time.  Two instances of the script will read the counter, increment it, then write the counter back into the database. If clients 1 and 2 both read the counter before writing it, then one of the increments will be lost. Explain to me in your email how to solve this problem.
 
+## Submission
+
+Send me an email with a link to your Cloud9 workspace. Include your name and subject line of track1 in the email.
