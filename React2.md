@@ -4,4 +4,4 @@ Do the [Facebook React Tutorial](https://facebook.github.io/react/docs/tutorial.
 
 ## Submission
 
-To complete this assignment, email me a link to your Cloud9 workspace. The code that you built from the tutorial should run correctly.
+To complete this assignment, email me a link to your Cloud9 workspace. The code that you built from the tutorial should run correctly.  Include your name and subject line of _react2_ in the email.
