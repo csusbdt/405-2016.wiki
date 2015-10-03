@@ -14,7 +14,7 @@ __CSE 405 Server Programming at CSUSB in Spring 2016__
 | ??? ??   |        | 100    | [[Blog1]]                  |           |
 | ??? ??   |        | 100    | [[Blog2]]                  |           |
 | ??? ??   |        | 100    | [[React1]]                 |           |
-| ??? ??   |        | 100    | [[React2]]                       | Do the [Facebook React Tutorial](https://facebook.github.io/react/docs/tutorial.html).          |
+| ??? ??   |        | 100    | [[React2]]                 |           |
 | ??? ??   |        | 100    | [[]]                       | Extend the system you built with the react tutorial so that comments are stored in a database.          |
 | ??? ??   |        | 100    | [[]]                       | Extend the react tutorial system so that an authenticated user can edit the text in a single page blog with a comment section.  Make sure the design of your system is consistent with React patterns.          |
 | ??? ??   |        | 100    | [[]]                       |           |
