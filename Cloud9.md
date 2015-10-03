@@ -10,15 +10,20 @@ In this course, you will create a single Cloud9 workspace named _cse405_ and use
 <pre>
 &lt;h2>CSE 405 Assignments&lt;/h2>
 &lt;ul>
-&nbsp;&nbsp;&lt;li>&lt;a href="html/">html&lt;/a>
-&nbsp;&nbsp;&lt;li>&lt;a href="css/">css&lt;/a>
-&nbsp;&nbsp;&lt;li>&lt;a href="less/">less&lt;/a>
-&nbsp;&nbsp;&lt;li>&lt;a href="bootstrap/">bootstrap&lt;/a>
-&nbsp;&nbsp;&lt;li>&lt;a href="ajax/">ajax&lt;/a>
-&nbsp;&nbsp;&lt;li>&lt;a href="ajax2/">ajax2&lt;/a>
-&nbsp;&nbsp;&lt;li>&lt;a href="react/">react&lt;/a>
+&nbsp;&nbsp;&lt;li>&lt;a href="track1/">html&lt;/a>
+&nbsp;&nbsp;&lt;li>&lt;a href="track2/">css&lt;/a>
+&nbsp;&nbsp;&lt;li>&lt;a href="login/">less&lt;/a>
+&nbsp;&nbsp;&lt;li>&lt;a href="blog1/">bootstrap&lt;/a>
+&nbsp;&nbsp;&lt;li>&lt;a href="blog2/">ajax&lt;/a>
+&nbsp;&nbsp;&lt;li>&lt;a href="react1/">react1&lt;/a>
+&nbsp;&nbsp;&lt;li>&lt;a href="react2/">react2&lt;/a>
+&nbsp;&nbsp;&lt;li>&lt;a href="react2/">react3&lt;/a>
+&nbsp;&nbsp;&lt;li>&lt;a href="react2/">react4&lt;/a>
 &lt;/ul>
 </pre>
 These links point to folders that contain work from subsequent assignments.
 4. Share your workspace with me, so that I can evaluate your work through out the course.  My Cloud9 id is _csusbdt_. Make sure you give me read-write privileges.
-5. Send me an email with a link to your workspace.  Write _cloud9 assignment_ in the subject line of the email.
+
+## Submission
+
+Send me an email with your name and a link to your workspace.  Write _cloud9_ in the subject line of the email.
