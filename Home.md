@@ -16,7 +16,7 @@ __CSE 405 Server Programming at CSUSB in Spring 2016__
 | ??? ??   |        | 100    | [[React1]]                 |           |
 | ??? ??   |        | 100    | [[React2]]                 |           |
 | ??? ??   |        | 100    | [[React3]]                 |           |
-| ??? ??   |        | 100    | [[]]                       | Extend the react tutorial system so that an authenticated user can edit the text in a single page blog with a comment section.  Make sure the design of your system is consistent with React patterns.          |
+| ??? ??   |        | 100    | [[React4]]                 |           |
 | ??? ??   |        | 100    | [[]]                       |           |
 | ??? ??   |        | 100    | [[]]                       |           |
 | ??? ??   |        | 100    | [[]]                       |           |
