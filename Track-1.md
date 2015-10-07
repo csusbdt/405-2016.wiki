@@ -4,8 +4,6 @@ There are two ways to build a Web page from database records: (1) incorporate in
 
 In this assignment, you will create a Web page that displays the number of times the page has been retrieved from the server (called page views).  You should do this using technique 1 above (page generation on the server).  In the next assignment, you will accomplish the same result using technique 2 (Ajax retrieval).
 
-There are a number of different ways to connect to the database 
-
 ## Instructions
 
 In your cse405 workspace, create a folder named _track1_. Place all the work you do for this assignment in this folder.
