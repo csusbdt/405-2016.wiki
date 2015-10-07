@@ -12,7 +12,18 @@ In your workspace, create a new MySQL database named _track1_.  Use this databas
 
 Create a script in _index.php_ that makes a database connection using the PHP PDO facility.  When the script runs, increment the value of a page counter in the database and then insert this number into the HTML that gets returned to the browser.
 
-Think about the race condition that exists when 2 clients access the script at the same time.  Two instances of the script will read the counter, increment it, then write the counter back into the database. If clients 1 and 2 both read the counter before writing it, then one of the increments will be lost. Explain to me in your email how to solve this problem.
+Think about the race condition that exists when 2 clients access the script at the same time.  Two instances of the script will read the counter, increment it, then write the counter back into the database. If clients 1 and 2 both read the counter before writing it, then one of the increments will be lost.  For this reason, the following algorithm will sometimes lose page views.
+
+    Select the counter column from page_views table.
+    Increment the retrieved counter value.
+    Update the counter column with the new counter value.
+
+An alternative process will not lose any views:
+
+    UPDATE page_views SET counter = counter + 1;
+    SELECT counter from page_views;
+
+Make sure you use this or other technique to avoid losing page views.
 
 ## Submission
 
