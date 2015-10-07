@@ -9,22 +9,19 @@ Once you have finished, make your Code School profile page public so I can verif
 Read [the documentation on how to create and use a MySQL database on Cloud9](https://docs.c9.io/docs/setup-a-database).  Create a sample database named _store_ that is modeled after the idea of a store that has to keep track of an inventory and its employees.  Create this database so that it contains 2 tables with the following structures.
 
 _employees table_
-+---------------+--------+
+
 | name          | salary |
-+---------------+--------+
+| --------------|--------|
 | Mick Jagg     | $12.00 |
 | Seth Mitts    | $9.00  |
 | Unpaid Intern | NULL   |
-+---------------+--------+
 
 _inventory table_
-+------+----------------+--------+-----------+
 | id   | name           | price  | available |
-+------+----------------+--------+-----------+
+|------|----------------|--------|-----------|
 |    1 | Bananas        | $1.50  |         1 |
 |    2 | Chair          | $39.99 |         0 |
 |    3 | Incoming Stock | NULL   |      NULL |
-+------+----------------+--------+-----------+
 
 This example was contributed by Mark Martinez.
 
