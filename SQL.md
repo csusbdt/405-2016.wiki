@@ -6,9 +6,27 @@ Do the SQL tutorial at Code School.
 
 Once you have finished, make your Code School profile page public so I can verify that you completed the work. There is a button near the upper right hand side of the report card page that lets you set your report card to public.  If I can not view your report card, you will not receive credit for this part of the assignment so make sure that you make it public.  To check that your report card is public, log out of code school and see if you can view your report card by following the link that you plan to send me.  Here is [my report card](http://www.codeschool.com/users/csusbdt) for example.
 
-Read the documentation on how to create and use a MySQL database on Cloud9.  Create a sample database named _fred_ that contains a table named _mydata_ with the following structure.
+Read [the documentation on how to create and use a MySQL database on Cloud9](https://docs.c9.io/docs/setup-a-database).  Create a sample database named _store_ that is modeled after the idea of a store that has to keep track of an inventory and its employees.  Create this database so that it contains 2 tables with the following structures.
 
-MARK, CAN YOU COME UPWITH A GOOD SAMPLE DATABASE STRUCTURE TO USE HERE?
+_employees table_
++---------------+--------+
+| name          | salary |
++---------------+--------+
+| Mick Jagg     | $12.00 |
+| Seth Mitts    | $9.00  |
+| Unpaid Intern | NULL   |
++---------------+--------+
+
+_inventory table_
++------+----------------+--------+-----------+
+| id   | name           | price  | available |
++------+----------------+--------+-----------+
+|    1 | Bananas        | $1.50  |         1 |
+|    2 | Chair          | $39.99 |         0 |
+|    3 | Incoming Stock | NULL   |      NULL |
++------+----------------+--------+-----------+
+
+This example was contributed by Mark Martinez.
 
 ## Submission
 
