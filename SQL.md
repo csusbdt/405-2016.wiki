@@ -17,6 +17,7 @@ _employees table_
 | Unpaid Intern | NULL   |
 
 _inventory table_
+
 | id   | name           | price  | available |
 |------|----------------|--------|-----------|
 |    1 | Bananas        | $1.50  |         1 |
