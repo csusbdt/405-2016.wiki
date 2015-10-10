@@ -8,8 +8,8 @@ __CSE 405 Server Programming at CSUSB in Spring 2016__
 | Apr 7    | c9     |  20    | [[Cloud9]]                 |           |
 | ??? ??   | sql    | 100    | [[SQL]]                    |  Complete the database description.         |
 | ??? ??   | php    | 100    | [[PHP]]                    |           |
-| ??? ??   | track1 | 100    | [[Track 1]]                |           |
-| ??? ??   | track2 | 100    | [[Track 2]]                |           |
+| ??? ??   | track1 | 100    | [[Track 1]]                | Need to provide video.  |
+| ??? ??   | track2 | 100    | [[Track 2]]                | Need to provide video.          |
 | ??? ??   | login  | 100    | [[Login]]                  |           |
 | ??? ??   | blog1  | 100    | [[Blog1]]                  |           |
 | ??? ??   | blog2  | 100    | [[Blog2]]                  |           |
