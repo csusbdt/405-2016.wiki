@@ -10,8 +10,6 @@ In your cse405 workspace, create a folder named _track2_. Place all the work you
 
 In your workspace, create a new MySQL database named _track2_.  Use this database to store a page view counter.
 
-MARK, I HAVE STUDENTS CREATE A NEW DATABASE FOR EACH ASSIGNMENT.  DOES THIS WORK OR DOES CLOUD9 LIMIT YOUR DATABASES TO FEWER THAN WE NEED?
-
 Create a file _index.html_ that contains the HTML the browser retrieves form the server.  Create a script in _page_views.php_ that makes a database connection using the PHP PDO facility.  When the script runs, increment the value of a page counter in the database and then return the number to the Javascript running in the browser.
 
 ## Submission
