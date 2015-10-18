@@ -2,7 +2,7 @@
 
 In your cse405 workspace, create a folder named _login_. Place all the work you do for this assignment in this folder.
 
-In your workspace, create a new MySQL database named _login_.  Use this database to store button clicks as described below.
+In your workspace, create a new MySQL database named _login_.  Use this database to store button clicks as described below.  All access with the database should be done using PHP PDO facilities.
 
 Create a login page.  When the user logs in, they go to the clickme page described next.
 
