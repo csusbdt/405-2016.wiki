@@ -1,7 +1,7 @@
 ## Instructions
 
-Do the [Facebook React Tutorial](https://facebook.github.io/react/docs/tutorial.html).  Do your work in a folder named _react2_ in your Cloud9 workspace.
+Extend the system you built with the react tutorial so that comments are stored in a database.  Put all of your work in a folder named _react2_.  Create a database named _react3_ for this assignment. All access with the database should be done using PHP PDO facilities.
 
 ## Submission
 
-To complete this assignment, email me a link to your Cloud9 workspace. The code that you built from the tutorial should run correctly.  Include your name and subject line of _react2_ in the email.
+Send me an email with a link to your Cloud9 workspace.  Include your name and subject line of _react2_ in the email.
