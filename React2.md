@@ -1,6 +1,6 @@
 ## Instructions
 
-Extend the system you built with the react tutorial so that comments are stored in a database.  Put all of your work in a folder named _react2_.  Create a database named _react2_ for this assignment. All access with the database should be done using PHP PDO facilities.
+Extend the react tutorial system so that an authenticated user can edit the text in a single page blog with a comment section.  Make sure the design of your system is consistent with React patterns.  Put all of your work in a folder named _react2_.  Create a database named _react2_ for this assignment. All access with the database should be done using PHP PDO facilities.
 
 ## Submission
 
