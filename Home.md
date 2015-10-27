@@ -13,5 +13,5 @@ __CSE 405 Server Programming at CSUSB in Spring 2016__
 | ??? ??   | login  | 100    | [[Login]]                  |           |
 | ??? ??   | blog1  | 100    | [[Blog1]]                  |           |
 | ??? ??   | blog2  | 100    | [[Blog2]]                  |           |
-| ??? ??   | react1 | 100    | [[React1]]                 |           |
-| ??? ??   | react2 | 100    | [[Final Project]]          |           |
+| ??? ??   | react1 | 100    | [[React]]                 |           |
+| ??? ??   | react2 | 100    | [[Project]]          |           |
