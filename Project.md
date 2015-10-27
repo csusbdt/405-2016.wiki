@@ -1,0 +1,16 @@
+## Instructions
+
+Create a single-page blogging system that has the following characteristics.
+
+* Each authenticated user can edit a single-page blog.
+* The main page of the system shows a list of blogs.  The user clicks on a blog to view the blog.
+* If a user owns the blog he is viewing, then he can edit the blog text and insert comments.
+* If a user does not own the blog he is viewing, then he can insert comments.
+
+To make this project simple, pre-populate the database with at least 3 users.  You don't need to create the functionality whereby user accounts are created.
+
+Use PHP PDO's and React in your solution.  Make sure the design of your system is consistent with React patterns.  Put all of your work in a folder named _project_.  Create a database named _project_ for this assignment.
+
+## Submission
+
+Send me an email with a link to your Cloud9 workspace.  Include your name and subject line of _project_ in the email.
