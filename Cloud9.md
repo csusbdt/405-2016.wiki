@@ -17,8 +17,6 @@ In this course, you will create a single Cloud9 workspace named _cse405_ and use
 &nbsp;&nbsp;&lt;li>&lt;a href="blog2/">blog2&lt;/a>
 &nbsp;&nbsp;&lt;li>&lt;a href="react1/">react1&lt;/a>
 &nbsp;&nbsp;&lt;li>&lt;a href="react2/">react2&lt;/a>
-&nbsp;&nbsp;&lt;li>&lt;a href="react2/">react3&lt;/a>
-&nbsp;&nbsp;&lt;li>&lt;a href="react2/">react4&lt;/a>
 &lt;/ul>
 </pre>
 These links point to folders that contain work from subsequent assignments.
