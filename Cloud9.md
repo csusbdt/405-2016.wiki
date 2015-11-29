@@ -25,3 +25,16 @@ These links point to folders that contain work from subsequent assignments.
 ## Submission
 
 Send me an email with your name and a link to your workspace.  Write _cloud9_ in the subject line of the email.
+
+## Issue
+
+You might get the following error message when trying to run Apache.
+
+    sed: can't read /etc/php5/apache2/conf.d/20-xdebug.ini: No such file or directory
+    Process exited with code: 2
+
+If you do get this message, then open the URL that is displayed above the error message and then open a terminal window and run the following command:
+
+    apache2 -k start
+
+Now refresh the the page you opened for the displayed URL.
