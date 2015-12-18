@@ -15,8 +15,8 @@ In this course, you will create a single Cloud9 workspace named _cse405_ and use
 &nbsp;&nbsp;&lt;li>&lt;a href="login/">login&lt;/a>
 &nbsp;&nbsp;&lt;li>&lt;a href="blog1/">blog1&lt;/a>
 &nbsp;&nbsp;&lt;li>&lt;a href="blog2/">blog2&lt;/a>
-&nbsp;&nbsp;&lt;li>&lt;a href="react1/">react1&lt;/a>
-&nbsp;&nbsp;&lt;li>&lt;a href="react2/">react2&lt;/a>
+&nbsp;&nbsp;&lt;li>&lt;a href="react/">react&lt;/a>
+&nbsp;&nbsp;&lt;li>&lt;a href="project/">project&lt;/a>
 &lt;/ul>
 </pre>
 These links point to folders that contain work from subsequent assignments.
@@ -26,15 +26,10 @@ These links point to folders that contain work from subsequent assignments.
 
 Send me an email with your name and a link to your workspace.  Write _cloud9_ in the subject line of the email.
 
-## Issue
+## Note
 
-You might get the following error message when trying to run Apache.
-
-    sed: can't read /etc/php5/apache2/conf.d/20-xdebug.ini: No such file or directory
-    Process exited with code: 2
-
-If you do get this message, then open the URL that is displayed above the error message and then open a terminal window and run the following command:
+It's possible to control the Cloud9 Apache Web in your workspace from the terminal window.  For example, the following command starts the server.
 
     apache2 -k start
 
-Now refresh the the page you opened for the displayed URL.
+Run `apache2 -h` to see more options.
