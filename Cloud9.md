@@ -6,7 +6,7 @@ In this course, you will create a single Cloud9 workspace named _cse405_ and use
 
 1. Unless you already have one, create a free [Cloud9](http://c9.io/) account.
 2. Create a Cloud9 workspace named __cse405__ using the PHP project type.  You will do all your work in this workspace for the remainder of the course.
-3. Create a file named _index.html_ to serve as the home page for your site.  Include the following list in this file.  This file should be located directly the root folder of your cse405 workspace.
+3. Create a file named _index.html_ to serve as the home page for your site.  Include the following list in this file.
 <pre>
 &lt;h2>CSE 405 Assignments&lt;/h2>
 &lt;ul>
@@ -19,7 +19,7 @@ In this course, you will create a single Cloud9 workspace named _cse405_ and use
 &nbsp;&nbsp;&lt;li>&lt;a href="project/">project&lt;/a>
 &lt;/ul>
 </pre>
-These links point to folders that contain work from subsequent assignments.
+This Web page file should be located directly the root folder of your cse405 workspace. The links within the web page point to folders that contain work from subsequent assignments.  
 4. Share your workspace with me, so that I can evaluate your work through out the course.  My Cloud9 id is _csusbdt_. Make sure you give me read-write privileges.
 
 ## Submission
