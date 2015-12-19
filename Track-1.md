@@ -18,7 +18,7 @@ Think about the race condition that exists when 2 clients access the script at t
     Increment the retrieved counter value.
     Update the counter column with the new counter value.
 
-An alternative process will not lose any views:
+The following alternative process will not lose any views.
 
     UPDATE page_views SET counter = counter + 1;
     SELECT counter from page_views;
