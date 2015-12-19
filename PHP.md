@@ -12,4 +12,4 @@ The Codecademy lessons are known to have occasional mistakes.  If you suspect a 
 
 ## Note
 
-You won't need this information in this exercise, but when you start writing PHP code, you may want to learn how to use the Cloud9 debugger, which allows you to step through running PHP code.  The video [Debugging PHP Code with Cloud9](https://www.youtube.com/watch?v=l5HxwCMTMz8) shows how to do this.
+When you start writing PHP code, you may want to learn how to use the Cloud9 debugger, which allows you to step through running PHP code.  The video [Debugging PHP Code with Cloud9](https://www.youtube.com/watch?v=l5HxwCMTMz8) shows how to do this.
