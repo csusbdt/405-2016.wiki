@@ -48,6 +48,6 @@ Because I like to use the Unix screen utility when I work, I installed it with t
 
     sudo apt-get install screen
 
-Then I created _~/.screenrc_ with the following contents to skip the intro message.
+Then I created _~/.screenrc_ with the following contents to skip screen's intro message.
 
     startup_message off
