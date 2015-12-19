@@ -74,9 +74,8 @@ Keep in mind that tabs display differently in different viewing and editing tool
 
 ## How to submit work
 
-In general, each assignment in the course will correspond to a folder in your git repository.
-You submit work by pushing this assignment folder into your remote Git repository
-and then sending me an email to let me know you are submitting the assignment.
+In general, each assignment in the course will correspond to a folder in your Cloud9 workspace.
+You submit work by sending me an email to let me know you are submitting the assignment.
 After you submit work on an assignment for evaluation, I am willing to discuss with you the reasons for the
 score you receive, but I will not accept additional work in order to improve your score on the assignment.
 
@@ -91,7 +90,7 @@ Your score will be computed by dividing the total of all points earned by the to
 | Percent  | Grade |
 |----------|:-----:|
 | 94 - 100 |   A   |
-| 90 - 92  |   A-  |
+| 90 - 93  |   A-  |
 | 87 - 89  |   B+  |
 | 83 - 86  |   B   |
 | 80 - 82  |   B-  |
