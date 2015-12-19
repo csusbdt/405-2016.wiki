@@ -21,12 +21,12 @@ In this course, you will create a single Cloud9 workspace named _cse405_ and use
 </pre>
 This Web page file should be located directly the root folder of your cse405 workspace. The links within the web page point to folders that contain work from subsequent assignments.  
 4. Share your workspace with me, so that I can evaluate your work through out the course.  My Cloud9 id is _csusbdt_. Make sure you give me read-write privileges.
-
+s
 ## Submission
 
 Send me an email with your name and a link to your workspace.  Write _cloud9_ in the subject line of the email.
 
-## Note
+## Notes
 
 It's possible to control the Cloud9 Apache Web in your workspace from the terminal window.  For example, the following command starts the server.
 
@@ -47,3 +47,7 @@ You might want to become familiar with these files to learn more about how to co
 Because I like to use the Unix screen utility when I work, I installed it with the following command.
 
     sudo apt-get install screen
+
+Then I created _~/.screenrc_ with the following contents to skip the intro message.
+
+    startup_message off
