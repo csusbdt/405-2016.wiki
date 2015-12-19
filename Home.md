@@ -5,7 +5,7 @@ __CSE 405 Server Programming at CSUSB in Spring 2016__
 
 | Deadline |   ID   | Points |         Assignment         |   Notes   |
 |----------|:------:|-------:|----------------------------|-----------|
-| Apr 6    | c9     |  20    | [[Cloud9]]                 |           |
+| Apr 6    | c9     |  20    | [[Cloud9]]                 | [video](https://youtu.be/iudg_ji9iwk)     |
 | Apr 11   | sql    | 100    | [[SQL]]                    |           |
 | Apr 16   | php    | 100    | [[PHP]]                    |           |
 | Apr 22   | track1 | 100    | [[Track 1]]                |           |
