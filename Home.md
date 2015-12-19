@@ -5,13 +5,13 @@ __CSE 405 Server Programming at CSUSB in Spring 2016__
 
 | Deadline |   ID   | Points |         Assignment         |   Notes   |
 |----------|:------:|-------:|----------------------------|-----------|
-| Apr 7    | c9     |  20    | [[Cloud9]]                 |           |
-| ??? ??   | sql    | 100    | [[SQL]]                    |           |
-| ??? ??   | php    | 100    | [[PHP]]                    |           |
-| ??? ??   | track1 | 100    | [[Track 1]]                | TODO: Need to provide videos from this point on.  |
-| ??? ??   | track2 | 100    | [[Track 2]]                |           |
-| ??? ??   | login  | 100    | [[Login]]                  |           |
-| ??? ??   | blog1  | 100    | [[Blog1]]                  |           |
-| ??? ??   | blog2  | 100    | [[Blog2]]                  |           |
-| ??? ??   | react1 | 100    | [[React]]                 |           |
-| ??? ??   | react2 | 100    | [[Project]]          |           |
+| Apr 6    | c9     |  20    | [[Cloud9]]                 |           |
+| Apr 11   | sql    | 100    | [[SQL]]                    |           |
+| Apr 16   | php    | 100    | [[PHP]]                    |           |
+| Apr 22   | track1 | 100    | [[Track 1]]                |           |
+| Apr 29   | track2 | 100    | [[Track 2]]                |           |
+| May  6   | login  | 100    | [[Login]]                  |           |
+| May 13   | blog1  | 100    | [[Blog1]]                  |           |
+| May 20   | blog2  | 100    | [[Blog2]]                  |           |
+| May 27   | react1 | 100    | [[React]]                  |           |
+| Jun 13   | react2 | 100    | [[Project]]                |           |
