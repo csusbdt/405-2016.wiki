@@ -43,3 +43,7 @@ I learned how to do this by studying the configuration files under the following
     /etc/apache2/
 
 You might want to become familiar with these files to learn more about how to control the Apache Web server.
+
+Because I like to use the Unix screen utility when I work, I installed it with the following command.
+
+    sudo apt-get install screen
