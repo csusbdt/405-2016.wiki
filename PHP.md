@@ -8,7 +8,7 @@ Complete the [Codecademy PHP course](http://www.codecademy.com/tracks/php).
 
 After you complete the PHP course, email me a link to your Codecademy profile. For full credit on this assignment, your profile should show PHP as a completed skill.
 
-__NOTE:__ the Codecademy lessons are known to have occasional mistakes.  If you suspect a mistake in a particular lesson, you can check the forum comments for discussion and resolution.
+The Codecademy lessons are known to have occasional mistakes.  If you suspect a mistake in a particular lesson, you can check the forum comments for discussion and resolution.
 
 ## Note
 
