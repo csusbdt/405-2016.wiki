@@ -33,3 +33,13 @@ It's possible to control the Cloud9 Apache Web in your workspace from the termin
     apache2 -k start
 
 Run `apache2 -h` to see more options.
+
+If you use this approach to start and stop apache2 server, then you may need to issue the following command to discover the URL of your running site.
+
+    echo $C9_HOSTNAME
+
+I learned how to do this by studying the configuration files under the following folder.
+
+    /etc/apache2/
+
+You might want to become familiar with these files to learn more about how to control the Apache Web server.
