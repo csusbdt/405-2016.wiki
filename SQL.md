@@ -26,6 +26,17 @@ _inventory table_
 
 This example was contributed by Mark Martinez.
 
+## Command Line Notes
+
+To start and stop the MySQL server:
+
+    mysql-ctl start
+    mysql-ctl stop
+
+To open the MySQL command line interface:
+
+    mysql-ctl cli
+
 ## Submission
 
 To complete this assignment, email me a link to your public Code School report card and a link to your Cloud9 workspace so I can check that you created the database with the structure given above.
