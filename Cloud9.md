@@ -30,7 +30,7 @@ This Web page file should be located directly the root folder of your cse405 wor
 
 Send me an email with your name and a link to your workspace.  Write _cloud9_ in the subject line of the email.
 
-## Notes
+## Apache2
 
 It's possible to control the Cloud9 Apache Web in your workspace from the terminal window.  For example, the following command starts the server.
 
@@ -48,6 +48,8 @@ I learned how to do this by studying the configuration files under the following
 
 You might want to become familiar with these files to learn more about how to control the Apache Web server.
 
+## Unix Screen Utility
+
 Because I like to use the Unix screen utility when I work, I installed it with the following command.
 
     sudo apt-get install screen
@@ -55,3 +57,15 @@ Because I like to use the Unix screen utility when I work, I installed it with t
 Then I created _~/.screenrc_ with the following contents to skip screen's intro message.
 
     startup_message off
+
+Here are the screen commands I use:
+
+command        | description
+---------------|-------------
+screen         | Type in _screen_ in the console to start a screen session.
+exit           | Exit a screen instance.  When you exit all screen instances, the screen program exits. You should always cleanly exit all your screen instances when you want to stop working, unless you want to keep a session going to resume later.
+CTR-A C        | Create a screen instance.
+CTR-A spacebar | Switch to next screen instance.
+screen -d      | Detach a screen session.
+screen -r      | Resume a detached screen session.
+screen -dr     | Detach and resume a screen session. This is needed when you didn't exit a screen session cleanly.
