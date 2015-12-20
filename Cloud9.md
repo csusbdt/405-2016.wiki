@@ -64,7 +64,7 @@ command        | description
 ---------------|-------------
 screen         | Type in _screen_ in the console to start a screen session.
 exit           | Exit a screen instance.  When you exit all screen instances, the screen program exits. You should always cleanly exit all your screen instances when you want to stop working, unless you want to keep a session going to resume later.
-CTR-A C        | Create a screen instance.
+CTR-A <br> C   | Create a screen instance.
 CTR-A spacebar | Switch to next screen instance.
 screen -d      | Detach a screen session.
 screen -r      | Resume a detached screen session.
