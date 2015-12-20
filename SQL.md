@@ -29,3 +29,17 @@ This example was contributed by Mark Martinez.
 ## Submission
 
 To complete this assignment, email me a link to your public Code School report card and a link to your Cloud9 workspace so I can check that you created the database with the structure given above.
+
+## Additional
+
+The Code School tutorial is just an introduction to get you started.  Other SQL capabilities that you should learn about at an early stage include the following.
+
+* primary keys
+* foreign keys
+
+The following are also important to learn about fairly early.
+
+* SQL join clause
+* transactions
+
+Redundancy is an important topic when systems require availability.  Crash recovery is important if preservation of the data is essential.  For systems with large tables, you might need to look at sharding.
