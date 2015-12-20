@@ -42,4 +42,4 @@ The following are also important to learn about fairly early.
 * SQL join clause
 * transactions
 
-Redundancy is an important topic when systems require availability.  Crash recovery is important if preservation of the data is essential.  For systems with large tables, you might need to look at sharding.
+Redundancy is an important topic when systems require high availability.  Crash recovery is important if preservation of the data is essential.  And for systems with large tables, you might need to look at sharding.  If you want to work with databases, you should do a lot of research to build your knowledge and do experiments to attain full mastery.
