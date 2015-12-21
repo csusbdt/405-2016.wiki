@@ -42,6 +42,11 @@ Complete the missing code from the following implementation of index.php for the
 
 ~~~~
 <?php
+        // The database named _track1_ contains a table named _page_views_.  The page_views
+        // table contains a single row and a single column named _counter_.  This counter value 
+        // is incremented each time a browser requests the Web page.
+
+        // Establish a database connection.
         try {
                 $dbh = new PDO('mysql:host=localhost;dbname=track1', "root", NULL);
         } catch (PDOException $e) {
@@ -49,9 +54,6 @@ Complete the missing code from the following implementation of index.php for the
         }
 
         // Create a prepared statement to increment the number of page views.
-        // The database contains a table named _page_views_ which contains a single row 
-        // and a single column named _counter_.  This counter value is incremented each
-        // time a browser requests the Web page.
         INSERT CODE HERE
 
 
