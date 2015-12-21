@@ -16,6 +16,10 @@ Format the response from the server so that it is a JSON object.  Use the browse
 
 For the AJAX request, use the browser's _XMLHttpRequest_ constructor to communicate with the PHP running on the server side.  Do not use a library such as jQuery to do the AJAX request.
 
+## Video
+
+[Demonstration and discussion of this assignment](https://youtu.be/3EfaUcfKLfY)
+
 ## Submission
 
 Send me an email with a link to your Cloud9 workspace. Include your name and subject line of track2 in the email.
