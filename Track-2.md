@@ -12,6 +12,10 @@ In your workspace, create a new MySQL database named _track2_.  Use this databas
 
 Create a file _index.html_ that contains the HTML the browser retrieves form the server.  Create a script in _page_views.php_ that makes a database connection using the PHP PDO facility.  When the script runs, increment the value of a page counter in the database and then return the number to the Javascript running in the browser.
 
+Format the response from the server so that it is a JSON object.  Use the browser's _JSON.parse_ function to parse the response into a Javascript object.
+
+For the AJAX request, use the browser's _XMLHttpRequest_ constructor to communicate with the PHP running on the server side.  Do not use a library such as jQuery to do the AJAX request.
+
 ## Submission
 
 Send me an email with a link to your Cloud9 workspace. Include your name and subject line of track2 in the email.
