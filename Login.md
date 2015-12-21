@@ -16,6 +16,10 @@ If a user is logged in, if they go to the login page, they should be directed di
 
 Find out the default expiration time for the session that the login function is based on.  Change the expiration to 15 minutes.
 
+## Video
+
+* [Demonstration and discussion of the login assignment, part 1](https://youtu.be/F2aGHpfTTl4)
+
 ## Submission
 
 Send me an email with a link to your Cloud9 workspace. Include your name and subject line of _login_ in the email.
