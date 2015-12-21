@@ -36,4 +36,4 @@ Send me an email with a link to your Cloud9 workspace. Include your name and sub
 * What is the name of the header that the server returns to the browser that is used by PHP to maintain sessions?
 * Provide code for logout.php, which logs out the user.
 * Assume you have access to a function __check_valid(username, password)__, which returns true if the username and password are valid and false otherwise.  Provide code for login.php, which logs in the user.
-* Provide code for index.html, which submits username and password to login.php.
+* Provide code for index.php, which gets a username and password from the user and submits them to login.php.
