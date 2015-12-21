@@ -38,7 +38,7 @@ Send me an email with a link to your Cloud9 workspace. Include your name and sub
 
 ## Exam Questions
 
-Complete the missing code from the followong implementation of index.php for the Track 1 assignment.
+Complete the missing code from the following implementation of index.php for the Track 1 assignment.
 
 ~~~~
 <?php
@@ -47,14 +47,41 @@ Complete the missing code from the followong implementation of index.php for the
         } catch (PDOException $e) {
                 exit('Database connection failed: ' . $e->getMessage());
         }
-        $stmt = $dbh->prepare("UPDATE page_views SET counter = counter + 1");
+
+        // Create a prepared statement to increment the number of page views.
+        // The database contains a table named _page_views_ which contains a single row 
+        // and a single column named _counter_.  This counter value is incremented each
+        // time a browser requests the Web page.
+        INSERT CODE HERE
+
+
+
+        // Execute the prepared statement.  On failure, print "UPDATE failed" and 
+        // terminate further execution of the script.
         $stmt->execute() or exit("UPDATE failed.");
+        INSERT CODE HERE
 
-        $stmt = $dbh->prepare('SELECT counter from page_views');
-        $stmt->execute() or exit("SELECT failed.");
 
-        $row = $stmt->fetch() or exit("fetch failed.");
-        $counter = $row["counter"];
+
+        // Create a prepared statement to read the number of page views.
+        INSERT CODE HERE
+
+
+
+        // Execute the prepared statement.  On failure, print "SELECT failed" and 
+        // terminate further execution of the script.
+        INSERT CODE HERE
+
+
+        // Fetch the first row in the result set.  On failure, print "Fetch failed" and
+        // terminate further execution of the script.
+        INSERT CODE HERE
+
+
+        // Extract the counter value from the row and store into a variable named _$counter_.
+        INSERT CODE HERE
+
+
 ?>
 <p>
 Page Views: <?php print($counter) ?>
