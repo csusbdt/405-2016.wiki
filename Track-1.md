@@ -38,3 +38,25 @@ Send me an email with a link to your Cloud9 workspace. Include your name and sub
 
 ## Exam Questions
 
+Complete the missing code from the followong implementation of index.php for the Track 1 assignment.
+
+~~~~
+<?php
+        try {
+                $dbh = new PDO('mysql:host=localhost;dbname=track1', "root", NULL);
+        } catch (PDOException $e) {
+                exit('Database connection failed: ' . $e->getMessage());
+        }
+        $stmt = $dbh->prepare("UPDATE page_views SET counter = counter + 1");
+        $stmt->execute() or exit("UPDATE failed.");
+
+        $stmt = $dbh->prepare('SELECT counter from page_views');
+        $stmt->execute() or exit("SELECT failed.");
+
+        $row = $stmt->fetch() or exit("fetch failed.");
+        $counter = $row["counter"];
+?>
+<p>
+Page Views: <?php print($counter) ?>
+</p>
+~~~~
