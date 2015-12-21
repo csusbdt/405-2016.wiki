@@ -66,8 +66,8 @@ The missing code sections are designated with _INSERT CODE HERE_.
 
 ~~~~
 <?php
-    // The database named _track2_ contains a table named _page_views_.  The page_views
-    // table contains a single row and a single column named _counter_.  This counter value 
+    // The database named track2 contains a table named page_views.  The page_views
+    // table contains a single row and a single column named counter.  This counter value 
     // is incremented each time a browser requests the Web page.
 
     // Establish a database connection.
@@ -104,7 +104,7 @@ The missing code sections are designated with _INSERT CODE HERE_.
     INSERT CODE HERE
 
 
-    // Extract the counter value from the row and store into a variable named _$counter_.
+    // Extract the counter value from the row and store into a variable named $counter.
     INSERT CODE HERE
 
 
