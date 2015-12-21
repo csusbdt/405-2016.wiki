@@ -23,3 +23,97 @@ For the AJAX request, use the browser's _XMLHttpRequest_ constructor to communic
 ## Submission
 
 Send me an email with a link to your Cloud9 workspace. Include your name and subject line of track2 in the email.
+
+## Exam Questions
+
+Consider the following code for _index.html_, which was used to solve the Track2 assignment.
+
+~~~~
+<p>
+Page Views: <span id="page_views"></span>
+</p>
+
+<script>
+(function() {
+        var httpRequest = new XMLHttpRequest();
+        if (!httpRequest) {
+                alert('Browser not supported.');
+                return;
+        }
+        httpRequest.onreadystatechange = function() {
+                if (httpRequest.readyState === XMLHttpRequest.DONE) {
+                        if (httpRequest.status === 200) {
+                                try {
+                                        var response = JSON.parse(httpRequest.responseText);
+                                } catch(e) {
+                                        alert('JSON.parse exception.');
+                                }
+                                document.getElementById('page_views').innerHTML = response.counter;
+                        } else {
+                                alert('There was a problem with the request.');
+                                return;
+                        }
+                }
+        };
+        httpRequest.open('POST', 'http://cse405-csusbdt.c9users.io/track2/page_views.php');
+        httpRequest.send();
+})();
+</script>
+~~~~
+
+Complete the missing code from the following implementation of index.php for the Track 2 assignment.
+The missing code sections are designated with _INSERT CODE HERE_.
+
+~~~~
+<?php
+        // The database named _track1_ contains a table named _page_views_.  The page_views
+        // table contains a single row and a single column named _counter_.  This counter value 
+        // is incremented each time a browser requests the Web page.
+
+        // Establish a database connection.
+        try {
+                $dbh = new PDO('mysql:host=localhost;dbname=track1', "root", NULL);
+        } catch (PDOException $e) {
+                exit('Database connection failed: ' . $e->getMessage());
+        }
+
+        // Create a prepared statement to increment the number of page views.
+        INSERT CODE HERE
+
+
+
+        // Execute the prepared statement.  On failure, print "UPDATE failed" and 
+        // terminate further execution of the script.
+        $stmt->execute() or exit("UPDATE failed.");
+        INSERT CODE HERE
+
+
+
+        // Create a prepared statement to read the number of page views.
+        INSERT CODE HERE
+
+
+
+        // Execute the prepared statement.  On failure, print "SELECT failed" and 
+        // terminate further execution of the script.
+        INSERT CODE HERE
+
+
+        // Fetch the first row of the result set.  On failure, print "Fetch failed" and
+        // terminate further execution of the script.
+        INSERT CODE HERE
+
+
+        // Extract the counter value from the row and store into a variable named _$counter_.
+        INSERT CODE HERE
+
+
+?>
+<p>
+Page Views: 
+<?php 
+        // Display the counter value to the user.
+        print($counter) 
+?>
+</p>
+~~~~
