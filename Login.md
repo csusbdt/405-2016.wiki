@@ -23,3 +23,14 @@ Find out the default expiration time for the session that the login function is 
 ## Submission
 
 Send me an email with a link to your Cloud9 workspace. Include your name and subject line of _login_ in the email.
+
+## Exam Questions
+
+* What aspect of HTTP does PHP use to implement sessions?
+* What is the name of the variable that PHP provides to scripts to read and write session data?
+* Provide an example of code that reads session data.
+* Provide an example of code that writes session data.
+* How do we implement login using sessions?
+* Provide code that determines the user is not logged in and redirects the user to the login page.
+* What is the name of the header that the browser sends to the server that is used by PHP to maintain sessions?
+* What is the name of the header that the server returns to the browser that is used by PHP to maintain sessions?
