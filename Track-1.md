@@ -75,7 +75,7 @@ Complete the missing code from the following implementation of index.php for the
         INSERT CODE HERE
 
 
-        // Fetch the first row in the result set.  On failure, print "Fetch failed" and
+        // Fetch the first row of the result set.  On failure, print "Fetch failed" and
         // terminate further execution of the script.
         INSERT CODE HERE
 
@@ -86,6 +86,10 @@ Complete the missing code from the following implementation of index.php for the
 
 ?>
 <p>
-Page Views: <?php print($counter) ?>
+Page Views: 
+<?php 
+        // Display the counter value to the user.
+        print($counter) 
+?>
 </p>
 ~~~~
