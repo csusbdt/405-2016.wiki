@@ -66,54 +66,55 @@ The missing code sections are designated with _INSERT CODE HERE_.
 
 ~~~~
 <?php
-        // The database named _track1_ contains a table named _page_views_.  The page_views
-        // table contains a single row and a single column named _counter_.  This counter value 
-        // is incremented each time a browser requests the Web page.
+    // The database named _track2_ contains a table named _page_views_.  The page_views
+    // table contains a single row and a single column named _counter_.  This counter value 
+    // is incremented each time a browser requests the Web page.
 
-        // Establish a database connection.
-        try {
-                $dbh = new PDO('mysql:host=localhost;dbname=track1', "root", NULL);
-        } catch (PDOException $e) {
-                exit('Database connection failed: ' . $e->getMessage());
-        }
+    // Establish a database connection.
+    try {
+        $dbh = new PDO('mysql:host=localhost;dbname=track2', "root", NULL);
+    } catch (PDOException $e) {
+        exit('Database connection failed: ' . $e->getMessage());
+    }
 
-        // Create a prepared statement to increment the number of page views.
-        INSERT CODE HERE
-
-
-
-        // Execute the prepared statement.  On failure, print "UPDATE failed" and 
-        // terminate further execution of the script.
-        $stmt->execute() or exit("UPDATE failed.");
-        INSERT CODE HERE
+    // Create a prepared statement to increment the number of page views.
+    INSERT CODE HERE
 
 
 
-        // Create a prepared statement to read the number of page views.
-        INSERT CODE HERE
+    // Execute the prepared statement.  On failure, print "UPDATE failed" and 
+    // terminate further execution of the script.
+    $stmt->execute() or exit("UPDATE failed.");
+    INSERT CODE HERE
 
 
 
-        // Execute the prepared statement.  On failure, print "SELECT failed" and 
-        // terminate further execution of the script.
-        INSERT CODE HERE
+    // Create a prepared statement to read the number of page views.
+    INSERT CODE HERE
 
 
-        // Fetch the first row of the result set.  On failure, print "Fetch failed" and
-        // terminate further execution of the script.
-        INSERT CODE HERE
+
+    // Execute the prepared statement.  On failure, print "SELECT failed" and 
+    // terminate further execution of the script.
+    INSERT CODE HERE
 
 
-        // Extract the counter value from the row and store into a variable named _$counter_.
-        INSERT CODE HERE
+    // Fetch the first row of the result set.  On failure, print "Fetch failed" and
+    // terminate further execution of the script.
+    INSERT CODE HERE
+
+
+    // Extract the counter value from the row and store into a variable named _$counter_.
+    INSERT CODE HERE
+
+
+
+
+    // Return the page views counter to the browser using JSON.
+    INSERT CODE HERE
+
+
 
 
 ?>
-<p>
-Page Views: 
-<?php 
-        // Display the counter value to the user.
-        print($counter) 
-?>
-</p>
 ~~~~
