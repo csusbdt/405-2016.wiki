@@ -25,6 +25,8 @@ The following alternative process will not lose any views.
 
 Make sure you use this or other technique to avoid losing page views.
 
+Do error checking for all interactions with the PDO classes.  Catch and handle exceptions thrown by the PDO constructor and use the _A or exit("Error running A.")_ idiom when calling PDO functions.
+
 ## Video
 
 * [Demonstration and discussion of this assignment, part 1](https://youtu.be/QIeplhjyAa4)
@@ -33,3 +35,6 @@ Make sure you use this or other technique to avoid losing page views.
 ## Submission
 
 Send me an email with a link to your Cloud9 workspace. Include your name and subject line of track1 in the email.
+
+## Exam Questions
+
