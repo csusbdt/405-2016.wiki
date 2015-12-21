@@ -28,6 +28,7 @@ Make sure you use this or other technique to avoid losing page views.
 ## Video
 
 [Demonstration and discussion of this assignment, part 1](https://youtu.be/QIeplhjyAa4)
+[Demonstration and discussion of this assignment, part 2](https://youtu.be/AnW4B-YU3Ac)
 
 ## Submission
 
