@@ -35,28 +35,28 @@ Page Views: <span id="page_views"></span>
 
 <script>
 (function() {
-        var httpRequest = new XMLHttpRequest();
-        if (!httpRequest) {
-                alert('Browser not supported.');
-                return;
-        }
-        httpRequest.onreadystatechange = function() {
-                if (httpRequest.readyState === XMLHttpRequest.DONE) {
-                        if (httpRequest.status === 200) {
-                                try {
-                                        var response = JSON.parse(httpRequest.responseText);
-                                } catch(e) {
-                                        alert('JSON.parse exception.');
-                                }
-                                document.getElementById('page_views').innerHTML = response.counter;
-                        } else {
-                                alert('There was a problem with the request.');
-                                return;
-                        }
+    var httpRequest = new XMLHttpRequest();
+    if (!httpRequest) {
+        alert('Browser not supported.');
+        return;
+    }
+    httpRequest.onreadystatechange = function() {
+        if (httpRequest.readyState === XMLHttpRequest.DONE) {
+            if (httpRequest.status === 200) {
+                try {
+                    var response = JSON.parse(httpRequest.responseText);
+                } catch(e) {
+                    alert('JSON.parse exception.');
                 }
-        };
-        httpRequest.open('POST', 'http://cse405-csusbdt.c9users.io/track2/page_views.php');
-        httpRequest.send();
+                document.getElementById('page_views').innerHTML = response.counter;
+            } else {
+                alert('There was a problem with the request.');
+                return;
+            }
+        }
+    };
+    httpRequest.open('POST', 'http://cse405-csusbdt.c9users.io/track2/page_views.php');
+    httpRequest.send();
 })();
 </script>
 ~~~~
