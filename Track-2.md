@@ -61,7 +61,7 @@ Page Views: <span id="page_views"></span>
 </script>
 ~~~~
 
-Complete the missing code from the following implementation of index.php for the Track 2 assignment.
+Complete the missing code from the following implementation of _page_views.php_ for the Track 2 assignment.
 The missing code sections are designated with _INSERT CODE HERE_.
 
 ~~~~
