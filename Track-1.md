@@ -25,6 +25,10 @@ The following alternative process will not lose any views.
 
 Make sure you use this or other technique to avoid losing page views.
 
+## Video
+
+[Demonstration and discussion of this assignment, part 1](https://youtu.be/QIeplhjyAa4)
+
 ## Submission
 
 Send me an email with a link to your Cloud9 workspace. Include your name and subject line of track1 in the email.
