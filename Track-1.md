@@ -39,6 +39,7 @@ Send me an email with a link to your Cloud9 workspace. Include your name and sub
 ## Exam Questions
 
 Complete the missing code from the following implementation of index.php for the Track 1 assignment.
+The missing code sections are designated with _INSERT CODE HERE_.
 
 ~~~~
 <?php
