@@ -80,8 +80,7 @@ Add the code missing from the following login script.
     }
 
     // Extract the actual password.
-    $row = $stmt->fetch() or exit("fetch failed.");
-    $actual_password = $row["password"];
+    INSERT MISSING CODE HERE
 
     // If the submitted password does not match the actual password, 
     // then redirect to login page.
@@ -94,6 +93,7 @@ Add the code missing from the following login script.
 	
     // Log the user in.
     INSERT MISSING CODE HERE
+
 
 
  
