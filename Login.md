@@ -37,3 +37,67 @@ Send me an email with a link to your Cloud9 workspace. Include your name and sub
 * Provide code for logout.php, which logs out the user.
 * Assume you have access to a function __check_valid(username, password)__, which returns true if the username and password are valid and false otherwise.  Provide code for login.php, which logs in the user.
 * Provide code for index.php, which gets a username and password from the user and submits them to login.php.
+
+Add the code missing from the following login script.
+
+~~~~
+<?php
+
+    session_start();
+
+    // Extract the submitted username and password.
+    $username = $_POST['username'];
+    $submitted_password = $_POST['password'];
+
+    // Check for invalid data.
+    if (!isset($username) or !isset($submitted_password)) {
+        header('Location: ./'); 
+        INSERT MISSING LINE OF CODE HERE
+
+
+    }
+
+    // Connect to the database.
+    try {
+        $dbh = new PDO("mysql:host=localhost;dbname=login", "root", NULL);
+    } catch (PDOException $e) {
+        exit('Database connection failed: ' . $e->getMessage());
+    }
+
+    // Retrieve the actual password for the given user.
+    $stmt = $dbh->prepare("SELECT password FROM users WHERE username = :username");
+    INSERT MISSING CODE HERE
+
+
+
+
+    // If there is no such user, then redirect to login page.
+    if ($stmt->rowCount() == 0) {
+        header('Location: ./');
+        INSERT MISSING LINE OF CODE HERE
+
+
+    }
+
+    // Extract the actual password.
+    $row = $stmt->fetch() or exit("fetch failed.");
+    $actual_password = $row["password"];
+
+    // If the submitted password does not match the actual password, 
+    // then redirect to login page.
+    if ($submitted_password != $actual_password) {
+        header('Location: ./'); 
+        INSERT MISSING LINE OF CODE HERE
+
+
+    }
+	
+    // Log the user in.
+    INSERT MISSING CODE HERE
+
+
+ 
+    // Redirect to the clickme page.
+    header('Location: ./clickme.php'); 
+?>
+~~~~
