@@ -17,6 +17,7 @@ If a user is logged in, if they go to the login page, they should be directed di
 ## Video
 
 * [Demonstration and discussion of the login assignment, part 1](https://youtu.be/F2aGHpfTTl4)
+* [Demonstration and discussion of the login assignment, part 2](https://youtu.be/dZVlwo4Pwng)
 
 ## Submission
 
