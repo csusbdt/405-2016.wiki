@@ -13,3 +13,6 @@ The Codecademy lessons are known to have occasional mistakes.  If you suspect a 
 ## Note
 
 When you start writing PHP code, you may want to learn how to use the Cloud9 debugger, which allows you to step through running PHP code.  The video [Debugging PHP Code with Cloud9](https://www.youtube.com/watch?v=l5HxwCMTMz8) shows how to do this.  however, I haven't been able to get this to work yet.
+
+When coming from a C++ background, I feel it is important to understand the scoping rules of PHP.  In particular, if you want a function to have access to a global variable, you need to declar that variable inside the function with the keyword _global_.  See [Variable scope](http://php.net/manual/en/language.variables.scope.php).
+
