@@ -31,11 +31,11 @@ Send me an email with a link to your Cloud9 workspace. Include your name and sub
 * Provide an example of code that reads session data.
 * Provide an example of code that writes session data.
 * How do we implement login using sessions?
+* Provide code that appears at the top of a php file that checks to see if the user is logged in and redirects the browser to _index.php_ if not logged in.
 * Provide code that determines the user is not logged in and redirects the user to the login page.
 * What is the name of the header that the browser sends to the server that is used by PHP to maintain sessions?
 * What is the name of the header that the server returns to the browser that is used by PHP to maintain sessions?
 * Provide code for logout.php, which logs out the user.
-* Assume you have access to a function __check_valid(username, password)__, which returns true if the username and password are valid and false otherwise.  Provide code for login.php, which logs in the user.
 * Provide code for index.php, which gets a username and password from the user and submits them to login.php.
 
 Add the code missing from the following login script.
