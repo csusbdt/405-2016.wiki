@@ -5,7 +5,7 @@ Create a simple blog system that provides a single page blog for users.  The app
 The application should have the following pages:
 
 * The home page, which contains a list of links to all the user blog pages.
-* The view blog page, which displays the blog text for the user specified in the URL as follows: `viewblog.php?u=amy`.
+* The view blog page, which displays the blog text for the user specified in the URL as follows: `viewblog.php?u=amy`, where amy is the username of the owner of the blog.
 * The edit blog page, which lets a logged in user edit the text of their own blog page.
 
 Put all of your work for this assignment in a folder named _blog1_ and a database also named _blog1_.
