@@ -15,7 +15,7 @@ Use the PDO classes to interact with the database.  Use __PDO::prepare()__ to es
 ## Video
 
 * [Demonstration and discussion of this assignment, part 1](https://youtu.be/9Dm0ES94nc0)
-* more to come ...
+* [Demonstration and discussion of this assignment, part 2](https://youtu.be/H5M-jEVuLuQ)
 
 ## Submission
 
