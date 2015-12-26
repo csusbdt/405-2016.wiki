@@ -37,5 +37,8 @@ While viewing index.html, I opened the Dev Tools window.  I noticed a _React_ ta
 
 This displayed the constructor used to create the React class _HelloMessage_, which my code defines. 
 
+I added the name _window_ to the watch panel and expanded it to see the names in the global namespace.  I noticed two names that were in boldface font: __React__ and __ReactDOM__.  I assume that the React library added these.
+
+I started reading through the [Top-Level API](https://facebook.github.io/react/docs/top-level-api.html) in the Reference section of the React documentation.
 
  
