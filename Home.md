@@ -1,5 +1,7 @@
 # Course Website
 
+[[Notes]]
+
 __CSE 405 Server Programming at CSUSB in Spring 2016__
 
 
