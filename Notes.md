@@ -31,5 +31,11 @@ ReactDOM.render(
 
 I installed [React devtools](http://facebook.github.io/react/blog/2015/09/02/new-react-developer-tools.html) for Chrome.
 
+While viewing index.html, I opened the Dev Tools window.  I noticed a _React_ tab, which I selected.  In the rightmost panel, I noticed the line that said _$r in the console window_, so I submitted the following in the console window to see what would happen.
+
+    console.log($r);
+
+This displayed the constructor used to create the React class _HelloMessage_, which my code defines. 
+
 
  
