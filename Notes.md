@@ -6,7 +6,7 @@ I installed PHP on my Macbook.  I created a file named _index.html_ and started 
 
 This server is listening to port 8000, so I used [http://localhost:8000/](http://localhost:8000/) to access index.html.
 
-These notes start from [the React project on Github](https://github.com/facebook/react).  I studied the README.md file and other sources and created the following code.
+I studied the README.md file from [the React project on Github](https://github.com/facebook/react) and other sources and created the following code.  I placed this in _index.html_ and reloaded my browser window to see the changes.
 
 ~~~~
 <script src="https://fb.me/react-0.14.3.js"></script>
