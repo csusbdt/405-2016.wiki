@@ -6,5 +6,7 @@ These notes start from [the React project on Github](https://github.com/facebook
 
 ~~~~
 
+I installed [React devtools](http://facebook.github.io/react/blog/2015/09/02/new-react-developer-tools.html) for Chrome.
+
 
  
