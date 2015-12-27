@@ -41,7 +41,7 @@ I added the name _window_ to the watch panel and expanded it to see the names in
 
 I started reading through the [Top-Level API](https://facebook.github.io/react/docs/top-level-api.html) in the Reference section of the React documentation.
 
-To better understand the _hello_ example above, I replaced the JSX expressions with pure Javascript and I added a lot of comments.  The result was as follows.
+To better understand the _hello_ example above, I replaced the JSX expressions with pure Javascript and I added a lot of comments.  To help with this, I read [JSX in Depth](https://facebook.github.io/react/docs/jsx-in-depth.html) in the Guides section of the React documentation.  The result was as follows.
 
 ~~~~
 <script src="https://fb.me/react-0.14.3.js"></script>
