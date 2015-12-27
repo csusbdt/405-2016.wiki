@@ -126,3 +126,6 @@ ReactDOM.render(
 
 </script>
 ~~~~
+
+REALIZATION: JSX expressions always evaluate to React elements.
+
