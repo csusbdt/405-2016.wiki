@@ -88,3 +88,41 @@ ReactDOM.render(
 ~~~~
 
 I changed the type attribute in the script tag from _text/babel_ to _text/javascript_ because there was no more JSX to process. I also omitted the script element that loads the babel library because it was no longer needed.
+
+To better understand JSX, I went back to the JSX guide and then re-inserted JSX into my commented code, resulting in the following.
+
+~~~~
+<script src="https://fb.me/react-0.14.3.js"></script>
+<script src="https://fb.me/react-dom-0.14.3.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/babel-core/5.8.23/browser.min.js"></script>
+
+<div id="container" />
+
+<script type="text/babel">
+// Create a React class that encapsulates a 'name' property and
+// renders to a div with a greeting to a person with the name.
+// Creation of the class requires an object that specifies how
+// to render instances of the class.
+var spec = {
+        render: function() {
+                return <div>Hello, { this.props.name }</div>;
+        }
+};
+var HelloClass = React.createClass(spec);
+
+// Create a React element from the hello class.
+// Use a properties object to specify the name.
+var props = { name: 'John' };
+var helloElement = <HelloClass name="John" />;
+
+// Render the hello element into the DOM.
+// Specify an existing HTML element in the DOM that will
+// serve as a container for the element.
+var container = document.getElementById('container');
+ReactDOM.render(
+        helloElement,
+        container
+);
+
+</script>
+~~~~
