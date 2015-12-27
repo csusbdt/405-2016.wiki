@@ -142,5 +142,6 @@ I think this is useful when you need to create a number of different React eleme
 
 ~~~~
 var props = { name: 'John' };
+var helloJohn = <HelloClass {...props} />;
 var helloMary = <HelloClass {...props} name={'Mary'} />;
 ~~~~
