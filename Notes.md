@@ -41,4 +41,52 @@ I added the name _window_ to the watch panel and expanded it to see the names in
 
 I started reading through the [Top-Level API](https://facebook.github.io/react/docs/top-level-api.html) in the Reference section of the React documentation.
 
+To better understand the _hello_ example above, I replaced the JSX expressions with pure Javascript and I added a lot of comments.  The result was as follows.
+
+~~~~
+<script src="https://fb.me/react-0.14.3.js"></script>
+<script src="https://fb.me/react-dom-0.14.3.js"></script>
+
+<div id="container" />
+
+<script type="text/javascript">
+// Create a React class that encapsulates a 'name' property and
+// renders to a div with a greeting to a person with the name.
+// Creation of the class requires an object that specifies how
+// to render instances of the class.
+var spec = {
+        render: function() {
+                var divAttributes = null;
+                var divContents = 'Hello ' + this.props.name;
+                return React.createElement(
+                        'div',
+                        divAttributes,
+                        divContents
+                );
+        }
+};
+var HelloClass = React.createClass(spec);
+   
+// Create a React element from the hello class.
+// Use a properties object to specify the name.
+var props = { name: 'John' };
+var helloElement = React.createElement(
+        HelloClass, 
+        props
+);
  
+// Render the hello element into the DOM.
+// Specify an existing HTML element in the DOM that will
+// serve as a container for the element.
+var container = document.getElementById('container');
+ReactDOM.render(
+        helloElement,
+        container
+);
+
+</script>
+~~~~
+
+Note that I omitted the script element that loads the babel library.  This was needed to process the JSX.
+
+
