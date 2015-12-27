@@ -131,3 +131,16 @@ REALIZATION: JSX expressions always evaluate to React elements.
 
 I read that React classes need to start with an uppercase letter.  To see this, I changed _HelloClass_ to _helloClass_ in the 2 places where the name appears in the previous code and then observed the result.
  
+To test the spread attributes feature discussed in the documentation, I replaced `name="John"` with `{...props}` to get the following.
+
+~~~~
+var props = { name: 'John' };
+var helloElement = <HelloClass {...props} />;
+~~~~
+
+I think this is useful when you need to create a number of different React elements with similar properties.  You can use the spread operator to copy the properties to the element and then override any number of them.  The syntax for overriding is illustrated below.
+
+~~~~
+var props = { name: 'John' };
+var helloMary = <HelloClass {...props} name={'Mary'} />;
+~~~~
