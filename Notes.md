@@ -87,6 +87,6 @@ ReactDOM.render(
 </script>
 ~~~~
 
-Note that I omitted the script element that loads the babel library.  This was needed to process the JSX.
+Note that I omitted the script element that loads the babel library.  This was needed to process the JSX.  Also, I changed the type attribute in the script tag from _text/babel_ to _text/javascript_.
 
 
