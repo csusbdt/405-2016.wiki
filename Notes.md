@@ -129,3 +129,5 @@ ReactDOM.render(
 
 REALIZATION: JSX expressions always evaluate to React elements.
 
+I read that React classes need to start with an uppercase letter.  To see this, I changed _HelloClass_ to _helloClass_ in the 2 places where the name appears in the previous code and then observed the result.
+ 
