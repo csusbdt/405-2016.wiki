@@ -11,6 +11,10 @@ To make this project simple, pre-populate the database with at least 3 users.  Y
 
 Use PHP PDO's and React in your solution.  Make sure the design of your system is consistent with React patterns.  Put all of your work in a folder named _project_.  Create a database named _project_ for this assignment.
 
+Make sure that you do not mix React patterns with non-React patterns.  Your entire system should be designed around React.  Read [Thinking in React](https://facebook.github.io/react/docs/thinking-in-react.html) and other React documentation to understand how to do this.
+
+This is a challenging assignment so give your a lot of time for research and development.
+
 ## Submission
 
 Send me an email with a link to your Cloud9 workspace.  Include your name and subject line of _project_ in the email.
