@@ -4,9 +4,11 @@ Do your work for this assignment in a folder named _react_ in your Cloud9 worksp
 
 Create a database named _react_ for this assignment. All access with the database should be done using PHP PDO facilities.
 
-Do the [Facebook React Tutorial](https://facebook.github.io/react/docs/tutorial.html).  However, rather than using one of the server scripts provided at the start of the tutorial, write a PHP script yourself that gets the comment form submission and writes the comment text into the database.  This will happen near the end of the tutorial in the _Adding new comments_ section.
+Do the [Facebook React Tutorial](https://facebook.github.io/react/docs/tutorial.html).  After you are done with the tutorial, make the following 2 adjustments.
 
-The tutorial relies on the use of jQuery to do ajax transaction with the server.  You should remove this dependency from your code.  Develop your own ajax function that relies on the XMLHttpRequest constructor built into the browser.
+Rather than relying on a server script provided at the start of the tutorial, write PHP scripts to maintain the comments in the database.  A simple way to do this is to create a table with one column and one row, and use this single cell to store the json string representation of the comments.  Use a datatype of _text_ for this purpose.
+
+The tutorial also relies on the use of jQuery to do ajax transaction with the server.  You should remove this dependency from your code.  Develop your own ajax function that relies on the XMLHttpRequest constructor that is built into the browser.
 
 ## Submission
 
