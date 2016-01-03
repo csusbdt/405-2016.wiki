@@ -13,7 +13,7 @@ Use PHP PDO's and React in your solution.  Make sure the design of your system i
 
 Make sure that you do not mix React patterns with non-React patterns.  Your entire system should be designed around React.  Read [Thinking in React](https://facebook.github.io/react/docs/thinking-in-react.html) and other React documentation to understand how to do this.
 
-This is a challenging assignment so give your a lot of time for research and development.
+This is a challenging assignment so give yourself a lot of time for research and development.
 
 ## Submission
 
