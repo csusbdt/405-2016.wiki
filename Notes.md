@@ -145,3 +145,7 @@ var props = { name: 'John' };
 var helloJohn = <HelloClass {...props} />;
 var helloMary = <HelloClass {...props} name={'Mary'} />;
 ~~~~
+
+## Getting Started
+
+I went back to the [Getting Started](http://facebook.github.io/react/docs/getting-started.html) page in the React documentation.  I read through [Browserify](http://browserify.org/), the [Browserify Handbook](https://github.com/substack/browserify-handbook) and started reading about [Task automation using npm](http://substack.net/task_automation_with_npm_run), 
