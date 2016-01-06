@@ -64,7 +64,6 @@ To better understand the _hello_ example above, I replaced the JSX expressions w
 <script type="text/javascript">
 // Create a React class that encapsulates a 'name' property and
 // renders to a div with a greeting to a person with the name.
-
 // Creation of a React class requires an object that specifies how
 // to render instances of the class.
 var spec = {
@@ -102,7 +101,9 @@ ReactDOM.render(
 
 I changed the type attribute in the script tag from _text/babel_ to _text/javascript_ because there was no more JSX to process. I also omitted the script element that loads the babel library because it was no longer needed.
 
-To better understand JSX, I went back to the JSX guide and then re-inserted JSX into my commented code, resulting in the following.
+## Javascript to JSX
+
+After converting the JSX hello code to a pure Javascript implementation, I then went backwards to to JSX to see what I would come up with.  I was particularly interested in seeing how my comments would read.  The following was the result.
 
 ~~~~
 <script src="https://fb.me/react-0.14.3.js"></script>
@@ -114,7 +115,7 @@ To better understand JSX, I went back to the JSX guide and then re-inserted JSX 
 <script type="text/babel">
 // Create a React class that encapsulates a 'name' property and
 // renders to a div with a greeting to a person with the name.
-// Creation of the class requires an object that specifies how
+// Creation of a React class requires an object that specifies how
 // to render instances of the class.
 var spec = {
         render: function() {
@@ -140,7 +141,9 @@ ReactDOM.render(
 </script>
 ~~~~
 
-REALIZATION: JSX expressions always evaluate to React elements.
+IMPORTANT: I read that _JSX expressions always evaluate to React elements_, which made sense to me after going through the above exercises.
+
+## Further Experimentation
 
 I read that React classes need to start with an uppercase letter.  To see this, I changed _HelloClass_ to _helloClass_ in the 2 places where the name appears in the previous code and then observed the result.
  
