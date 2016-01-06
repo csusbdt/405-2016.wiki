@@ -143,9 +143,11 @@ ReactDOM.render(
 
 IMPORTANT: I read that _JSX expressions always evaluate to React elements_, which made sense to me after going through the above exercises.
 
-## Further Experimentation
+## Case Sensitivity
 
-I read that React classes need to start with an uppercase letter.  To see this, I changed _HelloClass_ to _helloClass_ in the 2 places where the name appears in the previous code and then observed the result.
+I read that React classes need to start with an uppercase letter.  To see this, I changed _HelloClass_ to _helloClass_ in the 2 places where the name appears in the previous code and then observed the resulting problems.
+
+## Spread Attributes Feature
  
 To test the spread attributes feature discussed in the documentation, I replaced `name="John"` with `{...props}` to get the following.
 
@@ -162,7 +164,7 @@ var helloJohn = <HelloClass {...props} />;
 var helloMary = <HelloClass {...props} name={'Mary'} />;
 ~~~~
 
-## Getting Started
+## Browserify
 
 I went back to the [Getting Started](http://facebook.github.io/react/docs/getting-started.html) page in the React documentation.  I read through [Browserify](http://browserify.org/), the [Browserify Handbook](https://github.com/substack/browserify-handbook) and started reading about [Task automation using npm](http://substack.net/task_automation_with_npm_run).
 
