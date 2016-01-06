@@ -1,4 +1,4 @@
-I have just started to learn React, which is an open source Javascript library maintained by Facebook.  I created this page as a place to start taking notes on what I learn and ideas for assignments and test questions for CSE 405.
+I have just started to learn React, which is an open source Javascript library maintained by Facebook.  I created this page as a place to start taking notes on what I learn and ideas for assignments for CSE 405.
 
 I installed PHP on my Macbook.  I created a file named _index.html_ and started a webserver instance using the following from the command line while in the same directory as index.html.
 
