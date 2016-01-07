@@ -208,6 +208,6 @@ I test watchify with the following.
 
     npm run watch
 
-## Command line Bable
+## Continue from here ...
 
 I plan to read and use the [Babel command-line tools](http://facebook.github.io/react/docs/getting-started.html#offline-transform) to convert JSX to plain Javascript.  I want to do this to better understand how JSX works.
