@@ -208,6 +208,14 @@ I test watchify with the following.
 
     npm run watch
 
+I read about _exorcist_ and decided it was useful, so I installed it.
+
+    sudo npm install -g exorcist
+
+Then I modified _package.json_ to make use of it; I changed the _build_ script as follows.
+
+    "build": "browserify main.js --debug | exorcist bundle.js.map > bundle.js"
+
 ## Continue from here ...
 
 I plan to read and use the [Babel command-line tools](http://facebook.github.io/react/docs/getting-started.html#offline-transform) to convert JSX to plain Javascript.  I want to do this to better understand how JSX works.
