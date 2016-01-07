@@ -218,4 +218,3 @@ Then I modified _package.json_ to make use of it; I changed the _build_ script a
 
 ## Continue from here ...
 
-I plan to read and use the [Babel command-line tools](http://facebook.github.io/react/docs/getting-started.html#offline-transform) to convert JSX to plain Javascript.  I want to do this to better understand how JSX works.
