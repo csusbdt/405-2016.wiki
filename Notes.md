@@ -183,7 +183,31 @@ Because the example requires the _uniq_ module, I used npm to retrieve it.
 
     npm install uniq
 
+I installed [watchify](https://www.npmjs.com/package/watchify).
 
+    sudo npm install -g watchify
 
+I generated an package.json file, choosing all the defaults.
+
+    npm init
+
+I modified the _scripts_ section of package.json as follows.
+
+~~~~
+  "scripts": {
+    "build": "browserify main.js -o bundle.js",
+    "watch": "watchify main.js -o bundle.js --debug --verbose"
+  },
+~~~~
+
+I tested generation of bundle.js with the following.
+
+    npm run build
+
+I test watchify with the following.
+
+    npm run watch
+
+## Command line Bable
 
 I plan to read and use the [Babel command-line tools](http://facebook.github.io/react/docs/getting-started.html#offline-transform) to convert JSX to plain Javascript.  I want to do this to better understand how JSX works.
