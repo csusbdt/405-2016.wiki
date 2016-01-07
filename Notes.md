@@ -166,6 +166,24 @@ var helloMary = <HelloClass {...props} name={'Mary'} />;
 
 ## Browserify
 
-I went back to the [Getting Started](http://facebook.github.io/react/docs/getting-started.html) page in the React documentation.  I read through [Browserify](http://browserify.org/), the [Browserify Handbook](https://github.com/substack/browserify-handbook) and started reading about [Task automation using npm](http://substack.net/task_automation_with_npm_run).
+I went back to the [Getting Started](http://facebook.github.io/react/docs/getting-started.html) page in the React documentation.  I read through [Browserify](http://browserify.org/), the [Browserify Handbook](https://github.com/substack/browserify-handbook) and started reading about [Task automation using npm](http://substack.net/task_automation_with_npm_run). I decided to install and experiment with Browserify.
+
+In my environment, I needed to use _sudo_ to install browserify as a global Nodejs module.
+
+    sudo npm install -g browserify
+
+I followed the example provided to _bundle up your first module_.
+
+I created a directory to do the example.
+
+    mkdir example
+    cd example
+
+Because the example requires the _uniq_ module, I used npm to retrieve it.
+
+    npm install uniq
+
+
+
 
 I plan to read and use the [Babel command-line tools](http://facebook.github.io/react/docs/getting-started.html#offline-transform) to convert JSX to plain Javascript.  I want to do this to better understand how JSX works.
