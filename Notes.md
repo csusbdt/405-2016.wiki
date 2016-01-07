@@ -216,5 +216,6 @@ Then I modified _package.json_ to make use of it; I changed the _build_ script a
 
     "build": "browserify main.js --debug | exorcist bundle.js.map > bundle.js"
 
-## Continue from here ...
+## Thinking In React
 
+I read [Thinking in React](http://facebook.github.io/react/docs/thinking-in-react.html) from the React documentation.  This was an excellent read that really wrapped it up for me.  I would like to experiment with the example they provided (a searchable product list).  I may get to this in a video.  Also, I watch a video and read a little bit about the Flux architecture.  To better understand the Flux architecture, I think it might make a good exercise to reorganize the searchable product list app so that it follows the Flux architecture.
