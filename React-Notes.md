@@ -10,6 +10,8 @@ I installed PHP on my Macbook.  I created a file named _index.html_ and started 
 
 This server is listening to port 8000, so I used [http://localhost:8000/](http://localhost:8000/) to access index.html.
 
+I ended up installing and using MAMP because it includes MySQL database with Apache.
+
 ## Experiment
 
 I studied the README.md file from [the React project on Github](https://github.com/facebook/react) and other sources and created the following code.  I placed this in _index.html_ and reloaded my browser window to see the changes.
