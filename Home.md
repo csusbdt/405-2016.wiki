@@ -13,5 +13,5 @@ __CSE 405 Server Programming at CSUSB in Spring 2016__
 | May  6   | login  | 100    | [[Login]]                  | [video 1](https://youtu.be/F2aGHpfTTl4) <br>[video 2](https://youtu.be/dZVlwo4Pwng) <br>[video 3](https://youtu.be/ihll2SUWLoU) |
 | May 13   | blog1  | 100    | [[Blog1]]                  | [video 1](https://youtu.be/9Dm0ES94nc0) <br>[video 2](https://youtu.be/H5M-jEVuLuQ) |
 | May 20   | blog2  | 100    | [[Blog2]]                  | I'm thinking about replacing this assignment with something else. |
-| May 27   | react1 | 100    | [[React]]                  | [[Notes]] |
+| May 27   | react1 | 100    | [[React]]                  |  |
 | Jun 13   | react2 | 100    | [[Project]]                |           |
