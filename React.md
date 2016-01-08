@@ -13,3 +13,7 @@ The tutorial also relies on the use of jQuery to do ajax transaction with the se
 ## Submission
 
 To complete this assignment, email me a link to your Cloud9 workspace.  Your code should run correctly.  Include your name and subject line of _react_ in the email.
+
+## Notes
+
+* My [[React Notes]]
