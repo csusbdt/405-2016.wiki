@@ -8,7 +8,7 @@ The application should have the following pages:
 * The view blog page, `viewblog.php`, which displays the blog text for the user specified in a URL as follows: `viewblog.php?u=username`, where _username_ is the username of the owner of the blog text.  For example, to change Amy to change the text of her blog, the url would be `viewblog.php?u=amy`.
 * The edit blog page, `editblog.php`, which lets a logged in user edit the blog text assigned to them.
 
-Put all of your work for this assignment in a folder named _blog1_ and a database also named _blog1_.
+Put all of your work for this assignment in a folder named _blog_ and a database also named _blog_.
 
 Use the PDO classes to interact with the database.  Use __PDO::prepare()__ to escape special characters to be inserted into the database.  Check that users can submit text with apostrophes(') and less than symbols (<).
 
@@ -19,4 +19,4 @@ Use the PDO classes to interact with the database.  Use __PDO::prepare()__ to es
 
 ## Submission
 
-Send me an email with a link to your Cloud9 workspace. Include your name and subject line of _blog1_ in the email.
+Send me an email with a link to your Cloud9 workspace. Include your name and subject line of _blog_ in the email.
