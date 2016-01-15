@@ -16,7 +16,6 @@ Here are the videos I recorded while working on this assignment.  These videos a
 
 * [video 1](https://youtu.be/RcrYyP5-t6Y)
 * [video 2](https://www.youtube.com/watch?v=L6zjM_njJxg)
-* [video 2](https://www.youtu.be/L6zjM_njJxg)
 * [video 3](https://youtu.be/R2DgK9Z1pEM)
 * [video 4](https://youtu.be/ZgwJsHSNBQo) 
 
