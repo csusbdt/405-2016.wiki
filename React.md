@@ -10,6 +10,16 @@ Rather than relying on a server script provided at the start of the tutorial, wr
 
 The tutorial also relies on the use of jQuery to do ajax transaction with the server.  You should remove this dependency from your code.  Develop your own ajax function that relies on the XMLHttpRequest constructor that is built into the browser.
 
+## Video
+
+Here are the videos I recorded while working on this assignment.  These videos are optional -- it's possible and good for you to do the research on your own.  I am new to React and also not an expert on PHP so these videos show you how I do research and solve problems.  
+
+* [video 1](https://youtu.be/RcrYyP5-t6Y)
+* [video 2](https://www.youtube.com/watch?v=L6zjM_njJxg)
+* [video 2](https://www.youtu.be/L6zjM_njJxg)
+* [video 3](https://youtu.be/R2DgK9Z1pEM)
+* [video 4](https://youtu.be/ZgwJsHSNBQo) 
+
 ## Submission
 
 To complete this assignment, email me a link to your Cloud9 workspace.  Your code should run correctly.  Include your name and subject line of _react_ in the email.
