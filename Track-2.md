@@ -24,9 +24,11 @@ For the AJAX request, use the browser's _XMLHttpRequest_ constructor to communic
 
 Send me an email with a link to your Cloud9 workspace. Include your name and subject line of track2 in the email.
 
-## Exam Questions
+## <s>Potential Exam Questions</s>
 
-Consider the following code for _index.html_, which was used to solve the Track2 assignment.
+Note: there will be no exams in this course.
+
+<s>Consider the following code for _index.html_, which was used to solve the Track2 assignment.</s>
 
 ~~~~
 <p>
@@ -61,8 +63,8 @@ Page Views: <span id="page_views"></span>
 </script>
 ~~~~
 
-Complete the missing code from the following implementation of _page_views.php_ for the Track 2 assignment.
-The missing code sections are designated with _INSERT CODE HERE_.
+<s>Complete the missing code from the following implementation of _page_views.php_ for the Track 2 assignment.
+The missing code sections are designated with _INSERT CODE HERE_.</s>
 
 ~~~~
 <?php
