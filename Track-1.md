@@ -36,9 +36,11 @@ Do error checking for all interactions with the PDO classes.  Catch and handle e
 
 Send me an email with a link to your Cloud9 workspace. Include your name and subject line of track1 in the email.
 
-## Exam Questions
+## <s>Potential Exam Questions</s>
 
-Complete the missing code from the following implementation of index.php for the Track 1 assignment.
+Note: there will be no exams in this course.
+
+<s>Complete the missing code from the following implementation of index.php for the Track 1 assignment.
 The missing code sections are designated with _INSERT CODE HERE_.
 
 ~~~~
@@ -94,3 +96,4 @@ Page Views:
 ?>
 </p>
 ~~~~
+</s>
