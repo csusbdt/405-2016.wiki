@@ -41,7 +41,7 @@ Send me an email with a link to your Cloud9 workspace. Include your name and sub
 Note: there will be no exams in this course.
 
 <s>Complete the missing code from the following implementation of index.php for the Track 1 assignment.
-The missing code sections are designated with _INSERT CODE HERE_.
+The missing code sections are designated with _INSERT CODE HERE_.</s>
 
 ~~~~
 <?php
@@ -96,4 +96,4 @@ Page Views:
 ?>
 </p>
 ~~~~
-</s>
+
