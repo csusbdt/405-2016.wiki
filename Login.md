@@ -24,8 +24,11 @@ If a user is logged in, if they go to the login page, they should be directed di
 
 Send me an email with a link to your Cloud9 workspace. Include your name and subject line of _login_ in the email.
 
-## Exam Questions
+## <s>Potential Exam Questions</s>
 
+Note: there will be no exams in this course.
+
+<s>
 * What aspect of HTTP does PHP use to implement sessions?
 * What is the name of the variable that PHP provides to scripts to read and write session data?
 * Provide an example of code that reads session data.
@@ -37,8 +40,9 @@ Send me an email with a link to your Cloud9 workspace. Include your name and sub
 * What is the name of the header that the server returns to the browser that is used by PHP to maintain sessions?
 * Provide code for logout.php, which logs out the user.
 * Provide code for index.php, which gets a username and password from the user and submits them to login.php.
+</s>
 
-Add the code missing from the following login script.
+<s>Add the code missing from the following login script.</s>
 
 ~~~~
 <?php
