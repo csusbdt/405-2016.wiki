@@ -37,6 +37,8 @@ To open the MySQL command line interface:
 
     mysql-ctl cli
 
+Other useful information about managing your Cloud9 MySQL server can be found in [Setting Up MySQL](https://docs.c9.io/docs/setting-up-mysql).
+
 ## Submission
 
 To complete this assignment, email me a link to your public Code School report card and a link to your Cloud9 workspace so I can check that you created the database with the structure given above.
@@ -55,9 +57,11 @@ The following are also important to learn about fairly early.
 
 Redundancy is an important topic when systems require high availability.  Crash recovery is important if preservation of the data is essential.  And for systems with large tables, you might need to look at sharding.  If you want to work with databases, you need to do a lot of research to build your knowledge and do experiments to attain full mastery.
 
-## Exam Questions
+## <s>Exam Questions</s>
 
-Consider the following table of data.
+There are no exams in this course.
+
+<s>Consider the following table of data.</s>
 
 _inventory_
 
