@@ -20,7 +20,7 @@ This is a challenging assignment so give yourself a lot of time for research and
 ## Videos
 
 * [Part 1](https://youtu.be/a0jvcBllANk)
-* [Part 2]()
+* [Part 2](https://youtu.be/nuv9YA-vbC8)
 
 ## Submission
 
