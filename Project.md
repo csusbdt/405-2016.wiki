@@ -17,6 +17,11 @@ Make sure that you do not mix React patterns with non-React patterns.  Your enti
 
 This is a challenging assignment so give yourself a lot of time for research and development.
 
+## Videos
+
+* [Part 1](https://youtu.be/a0jvcBllANk)
+* [Part 2]()
+
 ## Submission
 
 Send me an email with a link to your Cloud9 workspace.  Include your name and subject line of _project_ in the email.
