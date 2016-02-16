@@ -27,6 +27,8 @@ Make sure you use this or other technique to avoid losing page views.
 
 Do error checking for all interactions with the PDO classes.  Catch and handle exceptions thrown by the PDO constructor and use the _A or exit("Error running A.")_ idiom when calling PDO functions.
 
+Make sure that you have access to your browser's Javascript console while you are working on this and subsequent assignments because you will likely need to use it to debug errors.
+
 ## Video
 
 * [Demonstration and discussion of this assignment, part 1](https://youtu.be/QIeplhjyAa4)
