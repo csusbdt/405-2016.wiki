@@ -1,0 +1,3 @@
+## Overview
+
+Most browsers have built-in tools that support Web development.  Sometimes, these tools are added to the browser through an extension or plug-in mechanism.  These tools are necessary for debugging Web applications.  At a minimum, you need to learn how to view the Javascript console in your browser.  How you do that depends on the browser you are using.  In CSE 322, I have students complete [the Dev-tools course on Code School](http://discover-devtools.codeschool.com/). If you use Chrome, this tutorial is good.  If you use a different browser for development, you need to find out how to access the Javascript console and other develop tools built into your browser or added through a plug-in.
