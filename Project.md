@@ -21,6 +21,7 @@ This is a challenging assignment so give yourself a lot of time for research and
 
 * [Part 1](https://youtu.be/a0jvcBllANk)
 * [Part 2](https://youtu.be/nuv9YA-vbC8)
+* [Part 3](https://youtu.be/eB0rzKLZmZ0)
 
 ## Submission
 
