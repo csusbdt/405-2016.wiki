@@ -24,6 +24,7 @@ This is a challenging assignment so give yourself a lot of time for research and
 * [Part 3](https://youtu.be/eB0rzKLZmZ0)
 * [Part 4](https://youtu.be/A3HaeeKcg4g)
 * [Part 5](https://youtu.be/w1gaek7rIPg)
+* [Part 6](https://youtu.be/YqgC4fBVSYc)
 
 ## Submission
 
