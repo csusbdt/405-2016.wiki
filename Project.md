@@ -29,6 +29,7 @@ This is a challenging assignment so give yourself a lot of time for research and
 * [Part 8](https://youtu.be/MU3xXAcm7bQ)
 * [Part 9](https://youtu.be/rDWQD_AqPKw)
 * [Part 10](https://youtu.be/eLmMQM3BK1o)
+* [Part 11](https://youtu.be/lchoMyMl8lk)
 
 ## Submission
 
