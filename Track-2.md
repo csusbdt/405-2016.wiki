@@ -12,7 +12,21 @@ In your workspace, create a new MySQL database named _track2_.  Use this databas
 
 Create a file _index.html_ that contains the HTML the browser retrieves form the server.  Create a script in _page_views.php_ that makes a database connection using the PHP PDO facility.  When the script runs, increment the value of a page counter in the database and then return the number to the Javascript running in the browser.
 
-Format the response from the server so that it is a JSON object.  Use the browser's _JSON.parse_ function to parse the response into a Javascript object.
+Format the response from the server so that it is a JSON object.  One way to do this is as follows.  Assume that the variable __$counter__ contains the page view count of 39.
+
+~~~
+$responseObject = array(counter => $counter);
+$json = json_encode($responseObject);
+print($json);
+~~~
+
+The expression <code>array(counter => $counter)</code> constructs an associative array with a single key named "counter" associate with the value _39_, assuming for this example that the page count is 39.  We can also refer to this associative array as an _object_; they are similar to objects in Javascript.
+
+The expression <code>json_encode($responseObject)</code> generates the string _{ "counter": 39 }_.  This string is the JSON representation of the object referred to by <code>$responseObject</code>.
+
+The expression <code>print($json)</code> writes the json string into the body of the HTTP response message to be returned to the browser.
+
+Use the browser's _JSON.parse_ function to parse the response into a Javascript object.
 
 For the AJAX request, use the browser's _XMLHttpRequest_ constructor to communicate with the PHP running on the server side.  Do not use a library such as jQuery to do the AJAX request.
 
