@@ -16,15 +16,15 @@ Format the response from the server so that it is a JSON object.  One way to do 
 
 ~~~
 $responseObject = array(counter => $counter);
-$json = json_encode($responseObject);
-print($json);
+$jsonString = json_encode($responseObject);
+print($jsonString);
 ~~~
 
 The expression <code>array(counter => $counter)</code> constructs an associative array with a single key named "counter" associate with the value _39_, assuming for this example that the page count is 39.  We can also refer to this associative array as an _object_; they are similar to objects in Javascript.
 
 The expression <code>json_encode($responseObject)</code> generates the string _{ "counter": 39 }_.  This string is the JSON representation of the object referred to by <code>$responseObject</code>.
 
-The expression <code>print($json)</code> writes the json string into the body of the HTTP response message to be returned to the browser.
+The expression <code>print($jsonString)</code> writes the JSON string into the body of the HTTP response message to be returned to the browser.
 
 For the AJAX request, use the browser's _XMLHttpRequest_ constructor to communicate with the PHP running on the server side.  Do not use a library such as jQuery to do the AJAX request.  Use the browser's _JSON.parse_ function to parse the response into a Javascript object.  The following code accomplishes this and can be used through out the remainder of the course for all ajax requests.
 
