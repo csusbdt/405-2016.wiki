@@ -18,8 +18,9 @@ The following code is taken from the PHP website; it can be used to log out a us
 
 ~~~
 <?php 
-    // The following is from http://php.net/session_destroy
-	
+    // The following code is taken from http://php.net/session_destroy
+    // It can be used to log out a user by destroying the current session.
+
     // Initialize the session.
     // If you are using session_name("something"), don't forget it now!
     session_start();
