@@ -26,7 +26,7 @@ The expression <code>json_encode($responseObject)</code> generates the string _{
 
 The expression <code>print($json)</code> writes the json string into the body of the HTTP response message to be returned to the browser.
 
-For the AJAX request, use the browser's _XMLHttpRequest_ constructor to communicate with the PHP running on the server side.  Do not use a library such as jQuery to do the AJAX request.  The following code can be used through out the remainder of the course for all ajax requests.
+For the AJAX request, use the browser's _XMLHttpRequest_ constructor to communicate with the PHP running on the server side.  Do not use a library such as jQuery to do the AJAX request.  Use the browser's _JSON.parse_ function to parse the response into a Javascript object.  The following code accomplishes this and can be used through out the remainder of the course for all ajax requests.
 
 ~~~
 // The following ajax function assumes that all data sent and received is in
@@ -67,109 +67,26 @@ You can place this code into a file named _ajax.js_ and include it in your html 
 <script src="ajax.js"></script>
 ~~~
 
-Use the browser's _JSON.parse_ function to parse the response into a Javascript object.
+With the ajax function defined above, you can do something like the following to retrieve the page counter and insert it into the Web page.  You will frequently hear people say "insert it into the DOM".
+
+~~~
+<p>
+Page Views: <span id="page_views"></span>
+</p>
+
+<script>
+ajax('page_views.php', null, function(responseObject) {
+	document.getElementById('page_views').innerHTML = responseObject.counter;
+});
+</script>
+~~~ 
 
 ## Video
+
+The following video is old and does not correspond exactly to the code given above.  Try to use the code given above or develop your own code that satisfies the criteria described above.
 
 [Demonstration and discussion of this assignment](https://youtu.be/3EfaUcfKLfY)
 
 ## Submission
 
 Send me an email with a link to your Cloud9 workspace. Include your name and subject line of track2 in the email.
-
-## <s>Potential Exam Questions</s>
-
-Note: there will be no exams in this course.
-
-<s>Consider the following code for _index.html_, which was used to solve the Track2 assignment.</s>
-
-~~~~
-<p>
-Page Views: <span id="page_views"></span>
-</p>
-
-<script>
-(function() {
-    var httpRequest = new XMLHttpRequest();
-    if (!httpRequest) {
-        alert('Browser not supported.');
-        return;
-    }
-    httpRequest.onreadystatechange = function() {
-        if (httpRequest.readyState === XMLHttpRequest.DONE) {
-            if (httpRequest.status === 200) {
-                try {
-                    var response = JSON.parse(httpRequest.responseText);
-                } catch(e) {
-                    alert('JSON.parse exception.');
-                }
-                document.getElementById('page_views').innerHTML = response.counter;
-            } else {
-                alert('There was a problem with the request.');
-                return;
-            }
-        }
-    };
-    httpRequest.open('POST', 'http://cse405-csusbdt.c9users.io/track2/page_views.php');
-    httpRequest.send();
-})();
-</script>
-~~~~
-
-<s>Complete the missing code from the following implementation of _page_views.php_ for the Track 2 assignment.
-The missing code sections are designated with _INSERT CODE HERE_.</s>
-
-~~~~
-<?php
-    // The database named track2 contains a table named page_views.  The page_views
-    // table contains a single row and a single column named counter.  This counter value 
-    // is incremented each time a browser requests the Web page.
-
-    // Establish a database connection.
-    try {
-        $dbh = new PDO('mysql:host=localhost;dbname=track2', "root", NULL);
-    } catch (PDOException $e) {
-        exit('Database connection failed: ' . $e->getMessage());
-    }
-
-    // Create a prepared statement to increment the number of page views.
-    INSERT CODE HERE
-
-
-
-    // Execute the prepared statement.  On failure, print "UPDATE failed" and 
-    // terminate further execution of the script.
-    $stmt->execute() or exit("UPDATE failed.");
-    INSERT CODE HERE
-
-
-
-    // Create a prepared statement to read the number of page views.
-    INSERT CODE HERE
-
-
-
-    // Execute the prepared statement.  On failure, print "SELECT failed" and 
-    // terminate further execution of the script.
-    INSERT CODE HERE
-
-
-    // Fetch the first row of the result set.  On failure, print "Fetch failed" and
-    // terminate further execution of the script.
-    INSERT CODE HERE
-
-
-    // Extract the counter value from the row and store into a variable named $counter.
-    INSERT CODE HERE
-
-
-
-
-    // Return the page views counter to the browser using JSON.
-    INSERT CODE HERE
-
-
-
-
-?>
-~~~~
