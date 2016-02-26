@@ -8,11 +8,33 @@ Create a login page.  When the user logs in, they go to the clickme page describ
 
 Create a Web page that has a button that says "Click me."  Track the number of times the logged in user clicks the button.  Track the number of clicks separately for each user.  Maintain these numbers in the database. 
 
-Require the user to login to access the clickme page.  If a user tries to access the clickme page directly, they should be redirected to the login page.
+Require the user to login to access the clickme page.  You should represent the state of being logged in by storing the username in the session under the key __username__.  The following code shows how to do this.
+
+~~~
+    // Log the user in.
+    $_SESSION['username'] = $username;
+~~~
+
+If a user tries to access the clickme page directly, they should be redirected to the login page.  The following code shows one way to do this.
+
+~~~
+<?php
+    session_start();
+    if (isset($_SESSION['username'])) {
+        header('Location: clickme.php');
+        exit();
+    }
+?>
+~~~
 
 Add a logout button to the clickme page.  When the user clicks on this button, they should be logged out and directed to the login page.
 
-If a user is logged in and they go to the login page, their browser should be redirected to the clickme page without having to log in again.
+If a user is logged in and they go to the login page, their browser should be redirected to the clickme page without having to log in again.  The following code shows how to redirect the browser to clickme.php.
+
+~~~
+    // Redirect to the clickme page.
+    header('Location: ./clickme.php'); 
+~~~
 
 The following code is taken from the PHP website; it can be used to log out a user by destroying the current session.
 
