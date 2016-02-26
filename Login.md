@@ -6,6 +6,27 @@ In your workspace, create a new MySQL database named _login_.  Use this database
 
 Create a login page.  When the user logs in, they go to the clickme page described next.
 
+Use a standard HTML form to get username and password from the user.  The following code shows what a login form would look like.
+
+~~~
+<form action="login.php" method="post">
+    Username: <input type="text"     value = "alice" name="username" size="36" /> <br>
+    Password: <input type="password" value = "1234"  name="password" size="36" /> <br>
+              <input type="submit"   value = "Submit" />
+</form>
+~~~
+
+The action attribute of the form element specifies the URL that the browser should submit the form data to.  In this case, we send the form data to _login.php_ and we use the HTTP POST method to send the data, which means the browser sends the form data in the body of the HTTP request message that is sent to the server.
+
+The code in login.php extracts the form data from the HTTP request message using the following code.
+
+~~~
+$username          = $_POST['username'];
+$submittedPassword = $_POST['password'];
+~~~
+
+We use the superglobal $_POST because the form data is sent using HTTP POST method.  If we had used the HTTP GET method, the form data would be found in $_GET.  Notice that the keys _username_ and _password_ correspond to the values of the _name_ attribute in the text and password input elements in the form.
+
 Create a Web page that has a button that says "Click me."  Track the number of times the logged in user clicks the button.  Track the number of clicks separately for each user.  Maintain these numbers in the database. 
 
 Require the user to login to access the clickme page.  You should represent the state of being logged in by storing the username in the session under the key __username__.  The following code shows how to do this.
