@@ -6,7 +6,7 @@ In your workspace, create a new MySQL database named _login_.  Use this database
 
 Create a login page.  When the user logs in, they go to the clickme page described next.
 
-Use a standard HTML form to get username and password from the user.  The following code shows what a login form would look like.
+Use a standard HTML form in the login page to get username and password from the user.  The following code shows what a login form would look like.
 
 ~~~
 <form action="login.php" method="post">
@@ -27,35 +27,71 @@ $submittedPassword = $_POST['password'];
 
 We use the superglobal $_POST because the form data is sent using HTTP POST method.  If we had used the HTTP GET method, the form data would be found in $_GET.  Notice that the keys _username_ and _password_ correspond to the values of the _name_ attribute in the text and password input elements in the form.
 
-Create a Web page that has a button that says "Click me."  Track the number of times the logged in user clicks the button.  Track the number of clicks separately for each user.  Maintain these numbers in the database. 
-
-Require the user to login to access the clickme page.  You should represent the state of being logged in by storing the username in the session under the key __username__.  The following code shows how to do this.
+After getting (and possibly validating) the form data, you should retrieve the password from the database for the given username.  You'll need to create a prepared statement with an SQL select command for this as follows.
 
 ~~~
-    // Log the user in.
-    $_SESSION['username'] = $username;
+$stmt = $dbh->prepare("SELECT password FROM users WHERE username = :username");
+$stmt->bindParam(':username', $username);
+$stmt->execute();
 ~~~
 
-If a user tries to access the clickme page directly, they should be redirected to the login page.  The following code shows one way to do this.
+Study the syntax of the above code.  Notice that the string _:username_ in the select string functions as a placeholder for the username string that will be inserted using a call to bindParam on the statement object.
+
+After executing the prepared statement, you should check to see if you got zero rows for a result.  If you get zero rows it means the username does not exist in the database.  In this case, you should redirect the browser back to the login page and terminate the script at that point.  The following code shows how to do this.
 
 ~~~
-<?php
-    session_start();
-    if (isset($_SESSION['username'])) {
-        header('Location: clickme.php');
-        exit();
-    }
-?>
+// If there is no such user, then redirect to login page.
+if ($stmt->rowCount() == 0) {
+    header('Location: ./index.php'); 
+    exit();
+}
+~~~
+
+The above code assumes the page with the form is in a file named _index.php_.  After adding the _Location_ line to the HTTP response message header, we call exit to terminate the script because there is no other information that needs to be sent to the browser.  The Location header tells the browser to load _index.php_.
+
+If the row count is not zero, then we assume the number of rows to be one, since the username field in the database should contain unique values.  The following code shows how to fetch the first row from the prepared statement and then extract the value from the password column.
+
+~~~
+$row = $stmt->fetch();
+$actualPassword = $row["password"];
+~~~
+
+You should then check if the actual password for the username equals the password that was sent by the browser. If they don't match, you should redirect the browser to the page with the login form.
+
+If the passwords match, then you should log the user in.  This is done by storing something in the session object to represent the state of being logged in.  In our case, let's do this by storing the username in the session under the key __username__.  The following code shows how to do this.
+
+~~~
+// Log the user in.
+$_SESSION['username'] = $username;
+~~~
+
+After modifying the session object, you can redirect the browser to load the clickme page.
+
+~~~
+// Redirect to the clickme page.
+header('Location: ./clickme.php'); 
+~~~
+
+The clickme page has a button that says "Click me."  Your application should track the number of times the logged in user clicks the button.  You should track the number of clicks separately for each user and maintain these numbers in the database.
+
+Require the user to login to access the clickme page.  That means you need to check whether the user is logged in at the beginning of the clickme.php script.  The following code shows how to do this.
+
+~~~
+session_start();
+
+if (!isset($_SESSION['username'])) {
+    header('Location: ./');
+    exit();
+}
+~~~
+
+You should run the command to start the session in each script that relies on session data.  This is done with the following.  Do this at the beginning of your scripts.
+
+~~~
+session_start();
 ~~~
 
 Add a logout button to the clickme page.  When the user clicks on this button, they should be logged out and directed to the login page.
-
-If a user is logged in and they go to the login page, their browser should be redirected to the clickme page without having to log in again.  The following code shows how to redirect the browser to clickme.php.
-
-~~~
-    // Redirect to the clickme page.
-    header('Location: ./clickme.php'); 
-~~~
 
 The following code is taken from the PHP website; it can be used to log out a user by destroying the current session.
 
@@ -86,9 +122,13 @@ The following code is taken from the PHP website; it can be used to log out a us
 ?>
 ~~~
 
+I left out a lot of detail on how to accomplish all the tasks.  It's import for you to try to figure out all the pieces of the puzzle.  Make use of the PHP documentation and perform a lot of small experiments to verify your understanding.
 
+You also need to be clear at all times the difference between code that executes on the server and code the executes on the client (in the browser).  The PHP scripts only run on the server and the Javascript runs only on the client.
 
 ## Video
+
+The following videos show how I completed this assignment.  I do not have much experience with PHP, which shows in the videos; I needed to reference the manual and do a lot of experimentation and debugging to get my code working.  Watching these videos is optional -- only use them if they help your understanding.
 
 * [Demonstration and discussion of the login assignment, part 1](https://youtu.be/F2aGHpfTTl4)
 * [Demonstration and discussion of the login assignment, part 2](https://youtu.be/dZVlwo4Pwng)
