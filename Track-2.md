@@ -26,9 +26,48 @@ The expression <code>json_encode($responseObject)</code> generates the string _{
 
 The expression <code>print($json)</code> writes the json string into the body of the HTTP response message to be returned to the browser.
 
-Use the browser's _JSON.parse_ function to parse the response into a Javascript object.
+For the AJAX request, use the browser's _XMLHttpRequest_ constructor to communicate with the PHP running on the server side.  Do not use a library such as jQuery to do the AJAX request.  The following code can be used through out the remainder of the course for all ajax requests.
 
-For the AJAX request, use the browser's _XMLHttpRequest_ constructor to communicate with the PHP running on the server side.  Do not use a library such as jQuery to do the AJAX request.
+~~~
+// The following ajax function assumes that all data sent and received is in
+// the form of a json encoded object sent using an http POST.
+function ajax(url, requestObject, responseHandler) {
+    var httpRequest = new XMLHttpRequest();
+    if (!httpRequest) {
+        alert('Browser not supported.');
+        return;
+    }
+    httpRequest.onreadystatechange = function() {
+        var responseObject;
+        if (httpRequest.readyState === XMLHttpRequest.DONE) {
+            if (httpRequest.status === 200) {
+                try {
+                    responseObject = JSON.parse(httpRequest.responseText);
+                } catch(e) {
+                    responseHandler({ 
+                        result: 'error', 
+                        msg: 'JSON.parse exception.\n' + httpRequest.responseText
+                    });
+                }
+                responseHandler(responseObject);
+            } else {
+                responseHandler({ result: 'error', msg: 'There was a problem with the request.'});
+            }
+        }
+    };
+    httpRequest.open('POST', url);
+    httpRequest.setRequestHeader("Content-type", "application/json");
+    httpRequest.send(JSON.stringify(requestObject));
+}
+~~~
+
+You can place this code into a file named _ajax.js_ and include it in your html file with the following.
+
+~~~
+<script src="ajax.js"></script>
+~~~
+
+Use the browser's _JSON.parse_ function to parse the response into a Javascript object.
 
 ## Video
 
