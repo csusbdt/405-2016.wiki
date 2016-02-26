@@ -122,9 +122,7 @@ The following code is taken from the PHP website; it can be used to log out a us
 ?>
 ~~~
 
-I left out a lot of detail on how to accomplish all the tasks.  It's import for you to try to figure out all the pieces of the puzzle.  Make use of the PHP documentation and perform a lot of small experiments to verify your understanding.
-
-You also need to be clear at all times the difference between code that executes on the server and code the executes on the client (in the browser).  The PHP scripts only run on the server and the Javascript runs only on the client.
+I left out a lot of detail on how to accomplish all the tasks so you'll need to try to figure out all the pieces of the puzzle by making use of the PHP documentation and performing a lot of small experiments to verify your understanding.
 
 ## Video
 
