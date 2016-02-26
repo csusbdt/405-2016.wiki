@@ -8,7 +8,7 @@ __CSE 405 Server Programming at CSUSB in Spring 2016__
 | Apr 6    | c9     |  20    | [[Cloud9]]                 | [video](https://youtu.be/iudg_ji9iwk)     |
 | Apr 11   | sql    | 100    | [[SQL]]                    |           |
 | Apr 16   | php    | 100    | [[PHP]]                    |           |
-| Apr 22   | track1 | 100    | [[Track 1]]                | [video 1](https://youtu.be/QIeplhjyAa4) <br>[video 2](https://youtu.be/AnW4B-YU3Ac) |
+| Apr 22   | track1 | 100    | [[Track 1]]                |           |
 | Apr 29   | track2 | 100    | [[Track 2]]                | [video](https://youtu.be/3EfaUcfKLfY) |
 | May  6   | login  | 100    | [[Login]]                  | [video 1](https://youtu.be/F2aGHpfTTl4) <br>[video 2](https://youtu.be/dZVlwo4Pwng) <br>[video 3](https://youtu.be/ihll2SUWLoU) |
 | May 13   | blog   | 100    | [[Blog]]                  | [video 1](https://youtu.be/9Dm0ES94nc0) <br>[video 2](https://youtu.be/H5M-jEVuLuQ) |
