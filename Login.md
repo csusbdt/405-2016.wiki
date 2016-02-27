@@ -1,12 +1,18 @@
+## Overview
+
+The purpose of this assignment is to learn how to implement user login and to manage data specific to a user.  In this assignment, you will build a 2 page web application.  The first page contains a login form and the second page, called the _clickme_ page, contains a button that says "Click me," another button that says "Logout" and a number that represents the total number of times the user has clicked the clickme button.  These number of clicks are associated with the user and persist between restarts of the web server.
+
 ## Instructions
 
 In your cse405 workspace, create a folder named _login_. Place all the work you do for this assignment in this folder.
 
 In your workspace, create a new MySQL database named _login_.  Use this database to store button clicks as described below.  All access with the database should be done using PHP PDO facilities.
 
-Create a login page.  When the user logs in, they go to the clickme page described next.
+Within the login database, create a table to store user data: a username, password and click count.
 
-Use a standard HTML form in the login page to get username and password from the user.  The following code shows what a login form would look like.
+Create a login page.  When the user logs in, the user's browser is directed to load the clickme page.
+
+Use a standard HTML form in the login page to get username and password from the user and submit to a PHP script on the server.  The following code shows what a login form would look like.
 
 ~~~
 <form action="login.php" method="post">
@@ -16,7 +22,12 @@ Use a standard HTML form in the login page to get username and password from the
 </form>
 ~~~
 
-The action attribute of the form element specifies the URL that the browser should submit the form data to.  In this case, we send the form data to _login.php_ and we use the HTTP POST method to send the data, which means the browser sends the form data in the body of the HTTP request message that is sent to the server.
+The action attribute of the form element specifies the URL that the browser should submit the form data to.  In this case, we send the form data to _login.php_ and we use the HTTP POST method to send the data, which means the browser sends the form data in the body of the HTTP request message sent to the server.
+
+The login.php script extracts the username and password from the HTTP message, then verifies that given username is in the database.  If the username is valid, the script compares the submitted password with the password for the username stored in the database.  If the passwords don't match, the browser is redirected back to the page with the login form.  If the passwords match, the script stores the username in the PHP session object on the server side as a means to represent the state of being logged in for that user.  Then the script directs the browser to load the clickme page.
+
+
+
 
 The code in login.php extracts the form data from the HTTP request message using the following code.
 
