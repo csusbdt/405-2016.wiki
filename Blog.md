@@ -1,11 +1,15 @@
+## Overview
+
+The purpose of this assignment is to strengthen your understanding of user authentication, authorization and database interaction.  You will create a system that allows users to publish blog text to a single page (a single page blog).  The architecture to use is based on the old fashioned approach of embedding data from the database in the web pages at HTML generation time on the server.  As such, it will not be a single page web application.
+
 ## Instructions
 
-Create a simple blog system that provides a single page blog for users.  The application allows authenticated users to edit the text in a page assigned to them but can only view the text in pages assigned to other users.  Unauthenticated users should be able to view all blog pages.  
+Create a simple blog system that provides a single page blog for users.  The application allows authenticated users to edit the text in a page assigned to them but can only view the text in pages assigned to other users.  Unauthenticated users should be able to view all blog pages.
 
 The application should have the following pages:
 
-* The home page, `index.php`, which contains a list of links to all the user blog pages.
-* The view blog page, `viewblog.php`, which displays the blog text for the user specified in a URL as follows: `viewblog.php?u=username`, where _username_ is the username of the owner of the blog text.  For example, to change Amy to change the text of her blog, the url would be `viewblog.php?u=amy`.
+* The home page, `index.php`, which contains a list of links to all the user blog pages.  When the user is logged in, the page includes a logout button.  When the user is not logged in, the page includes a login form.
+* The view blog page, `viewblog.php`, which displays the blog text for the user specified in a URL as follows: `viewblog.php?u=username`, where _username_ is the username of the owner of the blog text.  For example, for a user to view the blog of Alice, the url would be `viewblog.php?u=alice`.
 * The edit blog page, `editblog.php`, which lets a logged in user edit the blog text assigned to them.
 
 Put all of your work for this assignment in a folder named _blog_ and a database also named _blog_.
