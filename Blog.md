@@ -18,6 +18,8 @@ Use the PDO classes to interact with the database.  Use __PDO::prepare()__ to es
 
 ## Video
 
+These videos are optional -- only use as needed.  These are recordings of me solving this problem.  As you can see, I am not completely familiar with PHP or with MySQL so I need to access the documentation a lot, experiment a lot and debug a lot.  This is something you also need to do to develop mastery of software application development.  Perhaps you can develop an approach to learn more deeply and efficiently than me.  I hope you do.
+
 * [Demonstration and discussion of this assignment, part 1](https://youtu.be/9Dm0ES94nc0)
 * [Demonstration and discussion of this assignment, part 2](https://youtu.be/H5M-jEVuLuQ)
 
