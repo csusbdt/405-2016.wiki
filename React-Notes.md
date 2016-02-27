@@ -10,7 +10,7 @@ I installed PHP on my Macbook.  I created a file named _index.html_ and started 
 
 This server is listening to port 8000, so I used [http://localhost:8000/](http://localhost:8000/) to access index.html.
 
-I ended up installing and using MAMP because it includes MySQL database with Apache.
+However, I ended up installing and using MAMP instead of the above because it includes MySQL database with Apache.
 
 ## Experiment
 
