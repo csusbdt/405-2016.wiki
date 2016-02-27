@@ -36,7 +36,7 @@ As a result of what I learned in this process, I improved the instructions for t
 * [Part 11](https://youtu.be/lchoMyMl8lk)
 * [Part 12](https://youtu.be/autmyzST2X8)
 * [Part 13](https://youtu.be/pqymd4ryDP4)
-* [Part 14]()
+* [Part 14](https://youtu.be/06NjrAA4BGM)
 
 ## Submission
 
