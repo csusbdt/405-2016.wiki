@@ -75,38 +75,31 @@ $_SESSION['username'] = $username;
 
 After modifying the session object, you should redirect the browser to load the clickme page.  Do this with the header function as explained previously.
 
-
-
-
-
-
-The clickme page has a button that says "Click me."  Your application should track the number of times the logged in user clicks the button.  You should track the number of clicks separately for each user and maintain these numbers in the database.
-
-Require the user to login to access the clickme page.  That means you need to check whether the user is logged in at the beginning of the clickme.php script.  The following code shows how to do this.
+Before you access the session object through _$_SESSION_, you should run the command to start the session.  This is done with the following.  Do this at the beginning of your scripts that read or write to the session object.
 
 ~~~
 session_start();
+~~~
 
+The clickme page has a button that says "Click me."  Your application should track the number of times the logged in user clicks the button.  You should track the number of clicks separately for each user and maintain these numbers in the database.
+
+You should require that the user be logged in to access the clickme page.  That means you need to check whether the username is stored in the session object.  If the user is not logged in, you should redirect the browser to the login page.  The following code shows how to do this.
+
+~~~
 if (!isset($_SESSION['username'])) {
-    header('Location: ./');
+    header('Location: index.php');
     exit();
 }
 ~~~
 
-You should run the command to start the session in each script that relies on session data.  This is done with the following.  Do this at the beginning of your scripts.
-
-~~~
-session_start();
-~~~
-
 Add a logout button to the clickme page.  When the user clicks on this button, they should be logged out and directed to the login page.
 
-The following code is taken from the PHP website; it can be used to log out a user by destroying the current session.
+The most thorough way to log out is to destroy the session object and the session cookie.  The following code does this; it is taken from the PHP website.  Note that after destroying the session object, a new session object will be established when the user accesses the application's web pages.
 
 ~~~
 <?php 
-    // The following code is taken from http://php.net/session_destroy
-    // It can be used to log out a user by destroying the current session.
+    // The following code can be used to log out a user by destroying the current session.
+    // The code is taken from http://php.net/session_destroy
 
     // Initialize the session.
     // If you are using session_name("something"), don't forget it now!
@@ -134,7 +127,7 @@ I left out a lot of detail on how to accomplish all the tasks so you'll need to 
 
 ## Video
 
-The following videos show how I completed this assignment.  I do not have much experience with PHP, which shows in the videos; I needed to reference the manual and do a lot of experimentation and debugging to get my code working.  Watching these videos is optional -- only use them if they help your understanding.
+The following videos show how I completed this assignment.  I do not have much experience with PHP, which shows in the videos.  I needed to reference the manual and do a lot of experimentation and debugging to get my code working.  Watching these videos is optional -- only use them if they help your understanding.
 
 * [Demonstration and discussion of the login assignment, part 1](https://youtu.be/F2aGHpfTTl4)
 * [Demonstration and discussion of the login assignment, part 2](https://youtu.be/dZVlwo4Pwng)
