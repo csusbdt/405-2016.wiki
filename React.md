@@ -8,7 +8,7 @@ Do the [Facebook React Tutorial](https://facebook.github.io/react/docs/tutorial.
 
 Rather than relying on a server script provided at the start of the tutorial, write PHP scripts to maintain the comments in the database.
 
-The tutorial also relies on the use of jQuery to do ajax transaction with the server.  You should remove this dependency from your code.  Develop your own ajax function that relies on the XMLHttpRequest constructor that is built into the browser or use the ajax code provided to you in the [[Track2]] assignment.
+The tutorial also relies on the use of jQuery to do ajax transaction with the server.  You should remove this dependency from your code.  Develop your own ajax function that relies on the XMLHttpRequest constructor that is built into the browser or use the ajax code provided to you in the [[Track-2]] assignment.
 
 ## Video
 
