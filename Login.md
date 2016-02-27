@@ -26,19 +26,16 @@ The action attribute of the form element specifies the URL that the browser shou
 
 The login.php script extracts the username and password from the HTTP message, then verifies that given username is in the database.  If the username is valid, the script compares the submitted password with the password for the username stored in the database.  If the passwords don't match, the browser is redirected back to the page with the login form.  If the passwords match, the script stores the username in the PHP session object on the server side as a means to represent the state of being logged in for that user.  Then the script directs the browser to load the clickme page.
 
-
-
-
-The code in login.php extracts the form data from the HTTP request message using the following code.
+The following code shows how to extract form data from the HTTP request message.
 
 ~~~
 $username          = $_POST['username'];
 $submittedPassword = $_POST['password'];
 ~~~
 
-We use the superglobal $_POST because the form data is sent using HTTP POST method.  If we had used the HTTP GET method, the form data would be found in $_GET.  Notice that the keys _username_ and _password_ correspond to the values of the _name_ attribute in the text and password input elements in the form.
+We use the superglobal $_POST because the form data is sent using HTTP POST method.  If the form data were sent using HTTP GET, then we would use $_GET.  Notice that the keys _username_ and _password_ correspond to the values of the _name_ attribute in the text and password input elements in the form.
 
-After getting (and possibly validating) the form data, you should retrieve the password from the database for the given username.  You'll need to create a prepared statement with an SQL select command for this as follows.
+After getting (and possibly validating) the form data, you should retrieve the password from the database for the given username.  You'll need to create a prepared statement with an SQL select command for this as follows.  The following assumes that the table with user data is named _users_.
 
 ~~~
 $stmt = $dbh->prepare("SELECT password FROM users WHERE username = :username");
@@ -46,7 +43,7 @@ $stmt->bindParam(':username', $username);
 $stmt->execute();
 ~~~
 
-Study the syntax of the above code.  Notice that the string _:username_ in the select string functions as a placeholder for the username string that will be inserted using a call to bindParam on the statement object.
+Study the syntax of the above code.  Notice that _:username_ functions as a placeholder for the username string that will be inserted into the prepared statement using a call to bindParam.
 
 After executing the prepared statement, you should check to see if you got zero rows for a result.  If you get zero rows it means the username does not exist in the database.  In this case, you should redirect the browser back to the login page and terminate the script at that point.  The following code shows how to do this.
 
@@ -58,30 +55,30 @@ if ($stmt->rowCount() == 0) {
 }
 ~~~
 
-The above code assumes the page with the form is in a file named _index.php_.  After adding the _Location_ line to the HTTP response message header, we call exit to terminate the script because there is no other information that needs to be sent to the browser.  The Location header tells the browser to load _index.php_.
+The above code assumes the page with the login form is in a file named _index.php_.  We call the _header_ function to add a _Location_ line to the HTTP response message header.  This tells the browser to load _index.php_.  After adding the Location line to the header, we call _exit_ to terminate the script because there is no other information that needs to be sent to the browser.
 
-If the row count is not zero, then we assume the number of rows to be one, since the username field in the database should contain unique values.  The following code shows how to fetch the first row from the prepared statement and then extract the value from the password column.
+However, if the row count is not zero, then we assume the number of rows to be one (since the username field in the database should contain unique values).  The following code shows how to fetch the first row from the result set in the prepared statement and then access the string from the password column.
 
 ~~~
 $row = $stmt->fetch();
 $actualPassword = $row["password"];
 ~~~
 
-You should then check if the actual password for the username equals the password that was sent by the browser. If they don't match, you should redirect the browser to the page with the login form.
+You should then check if the actual password for the username equals the password that was sent by the browser. If the passwords don't match, you should redirect the browser to the page with the login form.  Use the _header_ function as previously shown to specify the Location for the browser to go to.
 
-If the passwords match, then you should log the user in.  This is done by storing something in the session object to represent the state of being logged in.  In our case, let's do this by storing the username in the session under the key __username__.  The following code shows how to do this.
+If the passwords do match, then you should log the user in.  This is done by storing something in the session object to represent the state of being logged in.  In our case, let's do this by storing the username in the user's session object under the key __username__.  The following code shows how to do this.
 
 ~~~
 // Log the user in.
 $_SESSION['username'] = $username;
 ~~~
 
-After modifying the session object, you can redirect the browser to load the clickme page.
+After modifying the session object, you should redirect the browser to load the clickme page.  Do this with the header function as explained previously.
 
-~~~
-// Redirect to the clickme page.
-header('Location: ./clickme.php'); 
-~~~
+
+
+
+
 
 The clickme page has a button that says "Click me."  Your application should track the number of times the logged in user clicks the button.  You should track the number of clicks separately for each user and maintain these numbers in the database.
 
