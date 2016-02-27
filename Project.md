@@ -21,7 +21,7 @@ This is a challenging assignment so give yourself a lot of time for research and
 
 It took me 9 hours to complete this project.  The following videos are a record of my 9 hours of work.  You don't need to watch these; I posted them in case you might find them useful.
 
-As a result of what I learned in this process, I modified the instructions for the earlier assignments in this course.
+As a result of what I learned in this process, I improved the instructions for the earlier assignments in this course.
 
 * [Part 1](https://youtu.be/a0jvcBllANk)
 * [Part 2](https://youtu.be/nuv9YA-vbC8)
