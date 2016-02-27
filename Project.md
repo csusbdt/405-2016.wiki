@@ -35,7 +35,7 @@ I plan on redoing videos for some of the earlier assignments to introduce materi
 * [Part 10](https://youtu.be/eLmMQM3BK1o)
 * [Part 11](https://youtu.be/lchoMyMl8lk)
 * [Part 12](https://youtu.be/autmyzST2X8)
-* [Part 13]()
+* [Part 13](https://youtu.be/pqymd4ryDP4)
 * [Part 14]()
 
 ## Submission
