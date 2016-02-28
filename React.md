@@ -44,7 +44,7 @@ You can use the following to retrieve the comments from the database and return 
 ?>
 ~~~
 
-The following code shows how to retrieve the data from comments.php using the ajax function given above.  The code changes the state of the component to refer to the retrieved comments.
+The following code shows how to retrieve the data from comments.php using the ajax function provided in the [[Track-2]] assignment.  The code changes the state of the component to refer to the retrieved comments.
 
 ~~~
 ajax(this.props.url, null, function(response) {
