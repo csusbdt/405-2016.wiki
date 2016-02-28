@@ -6,6 +6,8 @@ Libraries such as React, Angular and Ember are helping to push user interface co
 
 In this assignment, you will convert your solution to the [[Login]] assignment into one that uses React and follows the coding patterns described in the React documentation.
 
+You may want to install the [React Plugin for Chrome](http://facebook.github.io/react/blog/2015/09/02/new-react-developer-tools.html) if you use Chrome for development.  I don't know what's available for other browsers.
+
 ## Instructions
 
 Do your work for this assignment in a folder named _react_ in your Cloud9 workspace.
