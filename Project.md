@@ -4,8 +4,8 @@ Create a single-page blogging system that has the following characteristics.
 
 * Each authenticated user can edit a single-page blog.
 * The main page of the system shows a list of blogs.  The user clicks on a blog in this list to view the individual blog.
-* If a user owns the blog he is viewing, then he can edit the blog text and insert comments.
-* If a user does not own the blog he is viewing, then he can only insert comments.
+* If a user owns the blog he is viewing, then he can edit the blog text <s>and insert comments</s>.
+* <s>If a user does not own the blog he is viewing, then he can only insert comments</s>.
 
 To make this project simple, pre-populate the database with at least 3 users.  You don't need to create the functionality whereby user accounts are created.
 
