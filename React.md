@@ -67,7 +67,7 @@ $text   = $comment['text'];
 try {
     $dbh = new PDO("mysql:host=localhost;dbname=react", DB_USER, DB_PASSWORD);
     $dbh->setAttribute(PDO::ATTR_ERRMODE, PDO::ERRMODE_EXCEPTION);
-    $stmt = $dbh->prepare("INSERT INTO comment (author, text) values (:author, :text)");
+    $stmt = $dbh->prepare("INSERT INTO comments (author, text) values (:author, :text)");
     $stmt->bindParam(':author', $author, PDO::PARAM_STR);
     $stmt->bindParam(':text', $text, PDO::PARAM_STR);
     $stmt->execute();
