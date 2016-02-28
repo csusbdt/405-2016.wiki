@@ -71,7 +71,7 @@ try {
     $stmt->bindParam(':author', $author, PDO::PARAM_STR);
     $stmt->bindParam(':text', $text, PDO::PARAM_STR);
     $stmt->execute();
-    $stmt = $dbh->prepare("SELECT * from comment");
+    $stmt = $dbh->prepare("SELECT * from comments");
     $stmt->execute();
     $comments = $stmt->fetchAll(PDO::FETCH_OBJ);
     } catch (PDOException $e) {
