@@ -168,6 +168,8 @@ var helloMary = <HelloClass {...props} name={'Mary'} />;
 
 ## Browserify
 
+NOTE: I did not test building a React application.  I think it is straightforward; just look at the [Getting Started](https://facebook.github.io/react/docs/getting-started.html) for the npm commands needed.
+
 Browserify and the other tools I describe in this section are useful for bundling dependencies into a single file, enabling code to load modules by calling _require_, and automating tasks needed during testing and development.
 
 I went back to the [Getting Started](http://facebook.github.io/react/docs/getting-started.html) page in the React documentation.  I read through [Browserify](http://browserify.org/), the [Browserify Handbook](https://github.com/substack/browserify-handbook) and started reading about [Task automation using npm](http://substack.net/task_automation_with_npm_run). I decided to install and experiment with Browserify.
@@ -190,6 +192,8 @@ Because the example requires the _uniq_ module, I used npm to retrieve it.
 I installed [watchify](https://www.npmjs.com/package/watchify).
 
     sudo npm install -g watchify
+
+NOTE: I don't think you can use watchify in Cloud9; I tested this in a local development environment.
 
 I then generated a package.json file, choosing all the defaults.
 
