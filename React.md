@@ -10,6 +10,28 @@ Rather than relying on a server script provided at the start of the tutorial, wr
 
 The tutorial also relies on the use of jQuery to do ajax transaction with the server.  You should remove this dependency from your code.  Develop your own ajax function that relies on the XMLHttpRequest constructor that is built into the browser or use the ajax code provided to you in the [[Track-2]] assignment.
 
+## Hints
+
+You can use the following to retrieve the comments from the database and return the result to the browser.
+
+~~~
+<?php
+    try {
+        $dbh = new PDO("mysql:host=localhost;dbname=react", DB_USER, DB_PASSWORD);
+        $dbh->setAttribute(PDO::ATTR_ERRMODE, PDO::ERRMODE_EXCEPTION);
+        $stmt = $dbh->prepare("SELECT * from comments");
+        $stmt->execute();
+        $comments = $stmt->fetchAll();
+    } catch (PDOException $e) {
+        $response = array('result' => 'error', 'msg' => $e->getMessage());
+        print(json_encode($response));
+        exit();
+    }
+    $response = array( 'result' => 'success', 'comments' => $comments );
+    print(json_encode($response));
+?>
+~~~
+
 ## Video
 
 Here are the videos I recorded while working on this assignment.  These videos are optional -- it's possible and good for you to do the research on your own.  I am new to React and also not an expert on PHP so these videos show you how I do research and solve problems.  
