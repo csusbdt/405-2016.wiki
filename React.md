@@ -4,7 +4,7 @@ Do your work for this assignment in a folder named _react_ in your Cloud9 worksp
 
 Create a database named _react_ for this assignment. All access with the database should be done using PHP PDO facilities.
 
-Do the [Facebook React Tutorial](https://facebook.github.io/react/docs/tutorial.html).  After you are done with the tutorial, make the following 2 adjustments.
+Do the [Facebook React Tutorial](https://facebook.github.io/react/docs/tutorial.html).  While you are doing the tutorial, make the following 2 adjustments.
 
 Rather than relying on a server script provided at the start of the tutorial, write PHP scripts to maintain the comments in the database.
 
