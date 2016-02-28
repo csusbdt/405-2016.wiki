@@ -12,6 +12,18 @@ The tutorial also relies on the use of jQuery to do ajax transaction with the se
 
 ## Hints
 
+You can use the following SQL to create a table named _comments_.
+
+~~~
+CREATE TABLE comments (
+    id int primary key auto_increment,
+    author varchar(255),
+    text text
+);
+INSERT INTO comments (author, text) VALUES ('Alice', 'Hello Bob.');
+INSERT INTO comments (author, text) VALUES ('Bob', 'Hello *Alice*.');
+~~~
+
 You can use the following to retrieve the comments from the database and return the result to the browser.
 
 ~~~
@@ -30,6 +42,18 @@ You can use the following to retrieve the comments from the database and return 
     $response = array( 'result' => 'success', 'comments' => $comments );
     print(json_encode($response));
 ?>
+~~~
+
+The following code shows how to retrieve the data from comments.php using the ajax function given above.  The code changes the state of the component to refer to the retrieved comments.
+
+~~~
+ajax(this.props.url, null, function(response) {
+    if (response.result === 'error') {
+        console.log(response.msg);
+    } else {
+        this.setState({data: response.comments});
+    }
+}.bind(this));
 ~~~
 
 ## Video
