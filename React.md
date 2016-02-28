@@ -56,6 +56,34 @@ ajax(this.props.url, null, function(response) {
 }.bind(this));
 ~~~
 
+You can use the following code to add a new comment to the database.
+
+~~~
+<?php
+$comment = json_decode(file_get_contents("php://input"), true);
+$author = $comment['author'];
+$text   = $comment['text'];
+	
+try {
+    $dbh = new PDO("mysql:host=localhost;dbname=react", DB_USER, DB_PASSWORD);
+    $dbh->setAttribute(PDO::ATTR_ERRMODE, PDO::ERRMODE_EXCEPTION);
+    $stmt = $dbh->prepare("INSERT INTO comment (author, text) values (:author, :text)");
+    $stmt->bindParam(':author', $author, PDO::PARAM_STR);
+    $stmt->bindParam(':text', $text, PDO::PARAM_STR);
+    $stmt->execute();
+    $stmt = $dbh->prepare("SELECT * from comment");
+    $stmt->execute();
+    $comments = $stmt->fetchAll(PDO::FETCH_OBJ);
+    } catch (PDOException $e) {
+        $response = array('result' => 'error', 'msg' => $e->getMessage());
+        print(json_encode($response));
+        exit();
+    }
+    $response = array( 'result' => 'success', 'comments' => $comments );
+    print(json_encode($response));
+?>
+~~~
+
 ## Video
 
 Here are the videos I recorded while working on this assignment.  These videos are optional -- it's possible and good for you to do the research on your own.  I am new to React and also not an expert on PHP so these videos show you how I do research and solve problems.  
