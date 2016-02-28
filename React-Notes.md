@@ -105,7 +105,7 @@ I changed the type attribute in the script tag from _text/babel_ to _text/javasc
 
 ## Javascript to JSX
 
-After converting the JSX hello code to a pure Javascript implementation, I then went backwards to to JSX to see what I would come up with.  I was particularly interested in seeing how my comments would read.  The following was the result.
+After converting the JSX hello code to a pure Javascript implementation, I then went backwards to JSX to see what I would come up with.  I was particularly interested in seeing how my comments would read.  The following was the result.
 
 ~~~~
 <script src="https://fb.me/react-0.14.3.js"></script>
@@ -168,6 +168,8 @@ var helloMary = <HelloClass {...props} name={'Mary'} />;
 
 ## Browserify
 
+Browserify and the other tools I describe in this section are useful for bundling dependencies into a single file, enabling code to load modules by calling _require_, and automating tasks needed during testing and development.
+
 I went back to the [Getting Started](http://facebook.github.io/react/docs/getting-started.html) page in the React documentation.  I read through [Browserify](http://browserify.org/), the [Browserify Handbook](https://github.com/substack/browserify-handbook) and started reading about [Task automation using npm](http://substack.net/task_automation_with_npm_run). I decided to install and experiment with Browserify.
 
 In my environment, I needed to use _sudo_ to install browserify as a global Nodejs module.
@@ -189,7 +191,7 @@ I installed [watchify](https://www.npmjs.com/package/watchify).
 
     sudo npm install -g watchify
 
-I generated an package.json file, choosing all the defaults.
+I then generated a package.json file, choosing all the defaults.
 
     npm init
 
