@@ -21,7 +21,7 @@ Think about the race condition that exists when 2 clients access the script at t
 The following alternative process will not lose any views.
 
     UPDATE page_views SET counter = counter + 1;
-    SELECT counter from page_views;
+    SELECT counter FROM page_views;
 
 Make sure you use this or other technique to avoid losing page views.
 
@@ -34,7 +34,7 @@ Do error checking for all interactions with the PDO classes.  Catch and handle e
 		$dbh->setAttribute(PDO::ATTR_ERRMODE, PDO::ERRMODE_EXCEPTION);
 		$stmt = $dbh->prepare("UPDATE page_views SET counter = counter + 1");
 		$stmt->execute();
-		$stmt = $dbh->prepare('SELECT counter from page_views');
+		$stmt = $dbh->prepare('SELECT counter FROM page_views');
 		$stmt->execute();
 		$row = $stmt->fetch();
 		$counter = $row["counter"];
