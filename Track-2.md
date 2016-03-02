@@ -41,6 +41,10 @@ function ajax(url, requestObject, responseHandler) {
         var responseObject;
         if (httpRequest.readyState === XMLHttpRequest.DONE) {
             if (httpRequest.status === 200) {
+                if (httpRequest.responseText.trim().length === 0) {
+                    responseHandler({});
+                    return;
+                }
                 try {
                     responseObject = JSON.parse(httpRequest.responseText);
                 } catch(e) {
