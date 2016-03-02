@@ -23,7 +23,7 @@ Your result should be a single page Web application.  The user's browser should 
 You can use the following code to extract the json object from the incoming HTTP message.
 
 ~~~
-json_decode(file_get_contents("php://input"), true);
+$request = json_decode(file_get_contents("php://input"), true);
 ~~~
 
 ## Video
