@@ -22,7 +22,7 @@ Your result should be a single page Web application.  The user's browser should 
 
 ## Video
 
-Here are the videos I recorded while working on this assignment.  These videos are optional -- it's possible and good for you to do the research on your own.  
+Here are the videos I recorded while working on this assignment.  These videos are optional -- it might be better for your learning if you try to solve the problem using the React documentation.
 
 * [video 1]()
 
