@@ -16,6 +16,17 @@ Put all of your work for this assignment in a folder named _blog_ and a database
 
 Use the PDO classes to interact with the database.  Use __PDO::prepare()__ to escape special characters to be inserted into the database.  Check that users can submit text with apostrophes(') and less than symbols (<).
 
+## Hint
+
+The modify the blog text of a user, you will need to use an SQL UPDATE comment.  You will need to use the bindParam function of the PDO prepared statement class to get this to work.  The following shows how to do this.
+
+~~~
+$stmt = $dbh->prepare("UPDATE users SET blogtext = :blogtext WHERE username = :username");
+$stmt->bindParam(':blogtext', $blogtext);
+$stmt->bindParam(':username', $_SESSION['username']);
+$stmt->execute();
+~~~
+
 ## Video
 
 These videos are optional -- only use as needed.  These are recordings of me solving this problem.  As you can see, I am not completely familiar with PHP or with MySQL so I need to access the documentation a lot, experiment a lot and debug a lot.  This is something you also need to do to develop mastery of software application development.  Perhaps you can develop an approach to learn more deeply and efficiently than me.  I hope you do.
