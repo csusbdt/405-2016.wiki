@@ -20,6 +20,12 @@ Re-implement your solution to the [[Login]] assignment using React.
 
 Your result should be a single page Web application.  The user's browser should load a file named index.html that contains all of the code needed for the application (loaded through script elements).  When the user first loads the application, only the login form should be visible.  After logging in, the click button and logout button should be visible.  When the user clicks the logout button, the page should revert back to displaying the login form only.  All of this activity should be done using React and your ajax code; the browser should not load any other HTML file.
 
+You can use the following code to extract the json object from the incoming HTTP message.
+
+~~~
+json_decode(file_get_contents("php://input"), true);
+~~~
+
 ## Video
 
 Here are the videos I recorded while working on this assignment.  These videos are optional -- it might be better for your learning if you try to solve the problem using the React documentation.
