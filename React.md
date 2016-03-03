@@ -31,7 +31,7 @@ $request = json_decode(file_get_contents("php://input"), true);
 Here are the videos I recorded while working on this assignment.  These videos are optional -- it might be better for your learning if you try to solve the problem using the React documentation.
 
 * [video 1](https://youtu.be/ZCSFel-fD-Y)
-* [video 2]()
+* [video 2](https://youtu.be/dyvRpKzcmfQ)
 * [video 3]()
 * [video 4]()
 * [video 5]()
