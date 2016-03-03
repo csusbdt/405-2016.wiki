@@ -1,8 +1,12 @@
+## Overview
+
+This is an assignment that I decided to remove from the course.  I left it here in case I wanted to make use of it later.
+
 ## Instructions
 
-Do your work for this assignment in a folder named _react_ in your Cloud9 workspace.
+Do your work for this assignment in a folder named _react_tutorial_ in your Cloud9 workspace.
 
-Create a database named _react_ for this assignment. All access with the database should be done using PHP PDO facilities.
+Create a database named _react_tutorial_ for this assignment. All access with the database should be done using PHP PDO facilities.
 
 Do the [Facebook React Tutorial](https://facebook.github.io/react/docs/tutorial.html).  While you are doing the tutorial, make the following 2 adjustments.
 
