@@ -212,7 +212,7 @@ I tested generation of bundle.js with the following.
 
     npm run build
 
-I test watchify with the following.
+I tested watchify with the following.
 
     npm run watch
 
@@ -223,6 +223,8 @@ I read about _exorcist_ and decided it was useful, so I installed it.
 Then I modified _package.json_ to make use of it; I changed the _build_ script as follows.
 
     "build": "browserify main.js --debug | exorcist bundle.js.map > bundle.js"
+
+Exorcist in the above command removes the file _bundle.js.map_ from the output of browserify.  The redirection operator '>' channels the output into the file _bundle.js_.  This is useful for doing a release build of the application; during development you should keep _bundle.js.map_ in _bundle.js_.
 
 ## Thinking In React
 
