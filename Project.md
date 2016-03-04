@@ -18,6 +18,6 @@ Make sure that you do not mix React patterns with non-React patterns.  Your enti
 This is a challenging assignment so give yourself a lot of time for research and development.
 ## Submission
 
-For your learning, it is important that you do the work on this assignment by yourself.  To make sure that you do not copy the work of others, I will not accept email submissions of this assignment.  Instead, you need to see me in my office to submit this assignment.  I will ask you questions about what you submit to verify that you understand what you are submitting and that you did the work on your own.
+For your learning, it is important that you do the work on this assignment by yourself.  To make sure that you do not copy the work of others, I will not accept email submissions of this assignment.  Instead, you need to see me in my office to submit this assignment.  I will ask you questions to verify that you understand what you are submitting and that you did the work on your own.
 
-To submit see me during my office hours, during our scheduled final exam day or otherwise make an appointment with me.
+To submit this assignment, see me during my office hours, during our scheduled final exam day or otherwise make an appointment with me.
