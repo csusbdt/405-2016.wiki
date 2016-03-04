@@ -1,6 +1,6 @@
 ## Overview
 
-I have just started to learn [React](https://facebook.github.io/react/), which is an open source Javascript library maintained by Facebook.  I created this page as a place to start taking notes on what I learn and ideas for assignments for CSE 405.
+I have just started to learn [React](https://facebook.github.io/react/), which is an open source Javascript library maintained by Facebook.  I created this page to record the first steps I took to start learning React.  Many of the tools that I experimented with in these notes are not useful for doing the assignments in this course but they are useful for developing in a local environment (your laptop for instance) and for producing a release build of your Web application.
 
 ## Setup
 
