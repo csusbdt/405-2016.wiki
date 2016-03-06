@@ -56,29 +56,3 @@ The following are also important to learn about fairly early.
 * transactions
 
 Redundancy is an important topic when systems require high availability.  Crash recovery is important if preservation of the data is essential.  And for systems with large tables, you might need to look at sharding.  If you want to work with databases, you need to do a lot of research to build your knowledge and do experiments to attain full mastery.
-
-## <s>Exam Questions</s>
-
-There are no exams in this course.
-
-<s>Consider the following table of data.</s>
-
-_inventory_
-
-| id   | name           | quantity |
-|------|----------------|----------|
-|    1 | Beds           |        3 |
-|    2 | Chairs         |        2 |
-
-Write the SQL statements need to create the inventory table and insert the 2 rows of data show above.
-
-Write the SQL statement needed to retrieve the names of inventory items for which the store has 0 quantity.
-
-Write the SQL statement needed to change the number of beds in the inventory table to 9.
-
-Write the SQL statement that removes the row from the inventory table with id equal to 99.
-
-Write the SQL statement needed to display all fields of data for the inventory items whose quantity is larger than 0.
-
-Write the SQL statement that deletes the inventory table from the database.
-
