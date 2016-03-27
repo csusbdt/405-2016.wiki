@@ -1,6 +1,6 @@
 ## Introduction
 
-In this course, you will create a single Cloud9 workspace named _cse405_ and use it for all your assignments.  The purpose of this assignment is to get started with this process by creating a workspace and sharing it with me.
+In this course, you will create a single Cloud9 workspace named _cse405_ and use it for all your assignments.  The purpose of this assignment is to get started with this process by creating a workspace and sharing it with the teaching assistant and me.
 
 ## Instructions
 
@@ -20,7 +20,7 @@ In this course, you will create a single Cloud9 workspace named _cse405_ and use
 &lt;/ul>
 </pre>
 This Web page file should be located directly the root folder of your cse405 workspace. The links within the web page point to folders that contain work from subsequent assignments.  
-4. Share your workspace with me, so that I can evaluate your work through out the course.  My Cloud9 id is _csusbdt_. Make sure you give me read-write privileges.
+4. Share your workspace with Mark Swoope and me, so that we can evaluate your work through out the course.  Mark's Cloud9 id is _markswoope_ and my id is _csusbdt_. Make sure you give us read-write privileges to your workspace.
 
 ## Video
 
@@ -28,7 +28,7 @@ This Web page file should be located directly the root folder of your cse405 wor
 
 ## Submission
 
-Send me an email with your name and a link to your workspace.  Write _cloud9_ in the subject line of the email.
+Send teaching assistant Mark Swoope an email with your name and a link to your workspace.  His email address is markswoope0@gmail.com.  Write _cloud9_ in the subject line of the email.
 
 ## Apache2
 
