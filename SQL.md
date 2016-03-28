@@ -41,7 +41,7 @@ Other useful information about managing your Cloud9 MySQL server can be found in
 
 ## Submission
 
-To complete this assignment, email me a link to your public Code School report card and a link to your Cloud9 workspace so I can check that you created the database with the structure given above.
+To complete this assignment, email the teaching assistant a link to your public Code School report card and a link to your Cloud9 workspace so I can check that you created the database with the structure given above.
 
 ## Additional
 
