@@ -8,6 +8,7 @@
   <dt>Instructor</dt>      <dd>Dr. David Turner</dd>
   <dt>Email</dt>           <dd>dturner@csusb.edu</dd>
   <dt>Office hours</dt>    <dd>Mon. 3:30 - 5:30, Wed 3:30 - 5:30 (JB 340)</dd>
+  <dt>Teaching Assistant</dt> <dd>Mark Swoope markswoope0@gmail.com</dd>
   <dt>Course website</dt>  <dd><a href="http://github.com/csusbdt/405-2016/wiki">http://github.com/csusbdt/405-2016/wiki</a><dd>
   <dt>Grade Sheet</dt>     <dd><a href="https://docs.google.com/spreadsheets/d/1yWJKIAmTehkkSIOoMHKrfEHoPdpWhScgQXukv3VnrDE/pubhtml?gid=1&single=true">grade sheet</a></dd>
 </dl>
@@ -16,7 +17,7 @@
 
 This course is 100% Web-­based. There are no exams. All reading material is freely available on the Web. Your grade is based on the timely completion of a sequence of assignments, which are maintained on [the course website](http://github.com/csusbdt/405-2016/wiki).
 
-You will maintain your work in a Cloud9 workspace, which you should share with me through my Cloud9 id __csusbdt__.  Make sure that I have read-write access to your workspace. I will evaluate your work by reading and running your source code.
+You will maintain your work in a Cloud9 workspace, which you should share with Mark Swoope and me through our Cloud9 ids __markswoope__ and __csusbdt__.  Make sure that we have read-write access to your workspace. We will evaluate your work by reading and running your source code.
 
 ## System Requirements
 
