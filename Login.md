@@ -135,4 +135,4 @@ The following videos show how I completed this assignment.  I do not have much e
 
 ## Submission
 
-Send me an email with a link to your Cloud9 workspace. Include your name and subject line of _login_ in the email.
+Send the teaching assistant an email with a link to your Cloud9 workspace. Include your name and subject line of _login_ in the email.
