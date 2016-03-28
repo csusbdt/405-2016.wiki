@@ -39,7 +39,7 @@ Here are the videos I recorded while working on this assignment.  These videos a
 
 ## Submission
 
-To complete this assignment, email me a link to your Cloud9 workspace.  Your code should run correctly.  Include your name and subject line of _react_ in the email.
+To complete this assignment, email the teaching assistant a link to your Cloud9 workspace.  Your code should run correctly.  Include your name and subject line of _react_ in the email.
 
 ## Notes
 
