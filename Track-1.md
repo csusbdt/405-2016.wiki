@@ -55,4 +55,4 @@ These are old videos.  The snippet of code given above is better (IMO) that what
 
 ## Submission
 
-Send me an email with a link to your Cloud9 workspace. Include your name and subject line of track1 in the email.
+Send the teaching assistant an email with a link to your Cloud9 workspace. Include your name and subject line of track1 in the email.
