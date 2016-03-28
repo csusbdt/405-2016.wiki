@@ -93,4 +93,4 @@ The following video is old and does not correspond exactly to the code given abo
 
 ## Submission
 
-Send me an email with a link to your Cloud9 workspace. Include your name and subject line of track2 in the email.
+Send the teaching assistant an email with a link to your Cloud9 workspace. Include your name and subject line of track2 in the email.
