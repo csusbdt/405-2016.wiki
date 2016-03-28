@@ -36,4 +36,4 @@ These videos are optional -- only use as needed.  These are recordings of me sol
 
 ## Submission
 
-Send me an email with a link to your Cloud9 workspace. Include your name and subject line of _blog_ in the email.
+Send the teaching assistant an email with a link to your Cloud9 workspace. Include your name and subject line of _blog_ in the email.
