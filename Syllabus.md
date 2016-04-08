@@ -80,6 +80,10 @@ You submit work by sending me an email to let me know you are submitting the ass
 After you submit work on an assignment for evaluation, I am willing to discuss with you the reasons for the
 score you receive, but I will not accept additional work in order to improve your score on the assignment.
 
+## Late Assignment policy
+
+All late assignments (with the exception of the first assignment) will receive a 7 percent deduction from the final score for each day that is it late. 
+
 ## Plagiarism
 
 You should do the coding assignments on your own without copying code from other students or outside sources. If you see a situation where you think it is OK to embed the work of another in your program, than include a note in your source code that identifies the source of the code and send me an email to check whether this is acceptable for the purpose of completing an assignment.
