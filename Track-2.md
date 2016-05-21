@@ -55,7 +55,7 @@ function ajax(url, requestObject, responseHandler) {
                 }
                 responseHandler(responseObject);
             } else {
-                responseHandler({ result: 'error', msg: 'There was a problem with the request.'});
+                responseHandler({ result: 'error', msg: 'Ajax error, status: ' + this.status});
             }
         }
     };
