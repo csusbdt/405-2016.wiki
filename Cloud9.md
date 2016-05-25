@@ -13,8 +13,7 @@ In this course, you will create a single Cloud9 workspace named _cse405_ and use
 &nbsp;&nbsp;&lt;li>&lt;a href="track1/">track1&lt;/a>
 &nbsp;&nbsp;&lt;li>&lt;a href="track2/">track2&lt;/a>
 &nbsp;&nbsp;&lt;li>&lt;a href="login/">login&lt;/a>
-&nbsp;&nbsp;&lt;li>&lt;a href="blog1/">blog1&lt;/a>
-&nbsp;&nbsp;&lt;li>&lt;a href="blog2/">blog2&lt;/a>
+&nbsp;&nbsp;&lt;li>&lt;a href="blog2/">blog&lt;/a>
 &nbsp;&nbsp;&lt;li>&lt;a href="react/">react&lt;/a>
 &nbsp;&nbsp;&lt;li>&lt;a href="project/">project&lt;/a>
 &lt;/ul>
