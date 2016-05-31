@@ -1,3 +1,7 @@
+## Overview
+
+In this assignment you will use React to rebuild the Web application of the [[Blog]] assignment.  The purpose is to develop your understanding of React and Web development in general.  There is no video that you can follow so it may be more challenging.
+
 ## Instructions
 
 Create a single-page blogging system that has the following characteristics.
