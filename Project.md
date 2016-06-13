@@ -26,6 +26,8 @@ For your learning, it is important that you do the work on this assignment by yo
 
 To submit this assignment, email me a link to your workspace and make an appointment to meet me on a specific time and day or stop by my office at anytime.  My email address is dturner@csusb.edu.
 
+There is no partial credit available for this assignment.
+
 ## Notes
 
 [This discussion on React's onClick attribute](http://stackoverflow.com/questions/28511207/react-js-onclick-event-handler) might be useful.
