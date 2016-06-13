@@ -25,3 +25,7 @@ This is a challenging assignment so give yourself a lot of time for research and
 For your learning, it is important that you do the work on this assignment by yourself.  To make sure that you do not copy the work of others, we will not accept email submissions of this assignment.  Instead, you need to see me in my office to submit this assignment.  I will ask you questions to verify that you understand what you are submitting and that you did the work on your own.
 
 To submit this assignment, email me a link to your workspace and make an appointment to meet me on a specific time and day or stop by my office at anytime.  My email address is dturner@csusb.edu.
+
+## Notes
+
+[This discussion on React's onClick attribute](http://stackoverflow.com/questions/28511207/react-js-onclick-event-handler) might be useful.
