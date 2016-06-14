@@ -31,3 +31,6 @@ There is no partial credit available for this assignment.
 ## Notes
 
 [This discussion on React's onClick attribute](http://stackoverflow.com/questions/28511207/react-js-onclick-event-handler) might be useful.
+
+[Video demonstration on how to generate list of items with click handlers](https://youtu.be/sIBq0wKyv1Y)
+
